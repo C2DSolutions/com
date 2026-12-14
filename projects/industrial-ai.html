@@ -2,99 +2,154 @@
 <html lang="en">
 <head>
 <meta charset="utf-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1" />
+<meta content="width=device-width, initial-scale=1.0" name="viewport" />
 <title>Industrial AI — Detect Problems Early | Code Cortex</title>
 <meta name="description" content="Industrial AI: Machine-health monitoring and visual inspection, ready to pilot on your data." />
-<link rel="canonical" href="https://codecortexdigital.com/projects/industrial-ai.html" />
 <link rel="icon" href="../favicon.ico" sizes="any" />
 <link rel="icon" type="image/png" sizes="32x32" href="../favicon-32.png" />
 <link rel="apple-touch-icon" href="../apple-touch-icon.png" />
-<meta name="theme-color" content="#221a5a" />
+<meta name="theme-color" content="#fbfaf8" />
 <meta property="og:title" content="Industrial AI — Detect Problems Early | Code Cortex" />
 <meta property="og:description" content="Industrial AI: Machine-health monitoring and visual inspection, ready to pilot on your data." />
 <meta property="og:type" content="website" />
-<meta property="og:image" content="https://codecortexdigital.com/assets/education.png" />
-<link rel="preconnect" href="https://fonts.googleapis.com" />
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@500;600;700&display=swap" rel="stylesheet" />
-<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400..600,0..1,0&display=swap" rel="stylesheet" />
-<link rel="stylesheet" href="../css/site.css?v=20261214s" />
+<meta property="og:image" content="https://codecortexdigital.com/assets/home1.jpg" />
+<meta name="twitter:card" content="summary_large_image" />
+<script src="https://cdn.tailwindcss.com"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet" />
+<script>
+    (function () { var t; try { t = localStorage.getItem("cc-theme"); } catch (e) {} document.documentElement.setAttribute("data-theme", t === "dark" ? "dark" : "light"); })();
+    tailwind.config = {
+        theme: { extend: {
+            colors: { brand: "rgb(var(--c-brand) / <alpha-value>)", "brand-dark": "rgb(var(--c-brand-dark) / <alpha-value>)", "brand-soft": "var(--brand-soft)", accent: "rgb(var(--c-accent) / <alpha-value>)", "accent-soft": "var(--accent-soft)", ink: "rgb(var(--c-ink) / <alpha-value>)", muted: "rgb(var(--c-muted) / <alpha-value>)", bg: "rgb(var(--c-bg) / <alpha-value>)", "bg-alt": "rgb(var(--c-bg-alt) / <alpha-value>)", "bg-deep": "rgb(var(--c-bg-deep) / <alpha-value>)", border: "var(--border)", "tech-navy": "rgb(var(--c-navy) / <alpha-value>)", "tech-charcoal": "rgb(var(--c-charcoal) / <alpha-value>)" },
+            borderRadius: { DEFAULT: "0.35rem", lg: "0.5rem", xl: "0.75rem", "2xl": "1.25rem", full: "9999px" },
+            spacing: { "container-max": "1440px", "stack-md": "1rem", "gutter": "1.5rem", "stack-lg": "2.5rem", "margin-page": "2rem", "stack-sm": "0.5rem" },
+            fontFamily: { sans: ["Inter", "sans-serif"], display: ["Sora", "sans-serif"] },
+            fontSize: { h1: ["3.4rem", { lineHeight: "1.08", letterSpacing: "-0.03em", fontWeight: "800" }], h2: ["2.4rem", { lineHeight: "1.15", letterSpacing: "-0.02em", fontWeight: "800" }], h3: ["1.5rem", { lineHeight: "1.25", letterSpacing: "-0.01em", fontWeight: "700" }] }
+        } }
+    }
+</script>
+<link rel="canonical" href="https://codecortexdigital.com/projects/industrial-ai.html" />
+<link rel="stylesheet" href="../css/style.css?v=20261214j" />
 </head>
-<body>
-<a class="skip" href="#main">Skip to content</a>
+<body class="font-sans text-ink bg-bg min-h-screen flex flex-col overflow-x-hidden">
+<a href="#main" class="sr-only focus:not-sr-only focus:fixed focus:top-3 focus:left-3 focus:z-[100] focus:bg-brand focus:text-black focus:px-4 focus:py-2 focus:rounded-full font-bold">Skip to content</a>
 
-<div class="topbar">
-  <div class="container">
-    <div class="contact">
-      <a href="mailto:info@codecortexdigital.com"><span class="icon" aria-hidden="true">mail</span>info@codecortexdigital.com</a>
-      <span class="hide-sm"><span class="icon" aria-hidden="true">call</span>+92 315 722 7688</span>
+<nav id="siteHeader" class="fixed top-0 w-full z-50 bg-tech-navy/80 backdrop-blur-md border-b border-white/10 transition-shadow duration-300">
+    <div class="flex justify-between items-center h-20 px-margin-page max-w-container-max mx-auto">
+        <a href="../index.html" class="flex items-center gap-2 font-extrabold text-xl tracking-tight text-ink">
+            <img src="../assets/logo.jpeg" alt="Code Cortex" class="w-11 h-11 rounded-full object-cover bg-tech-charcoal ring-2 ring-brand/40 shadow-sm" />
+            Code<span class="text-brand">Cortex</span>
+        </a>
+        <div class="hidden lg:flex items-center gap-6">
+            <a href="../index.html" class="nav-link">Home</a>
+            <a href="../projects.html" class="nav-link active">Products</a>
+            <a href="../ai.html" class="nav-link">AI</a>
+            <a href="../about.html" class="nav-link">About</a>
+        </div>
+        <div class="hidden lg:flex items-center gap-3">
+            <button type="button" class="theme-toggle" aria-label="Switch theme" title="Switch light / dark"><svg class="i-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4.5"/><path d="M12 2v2.5M12 19.5V22M4.2 4.2l1.8 1.8M18 18l1.8 1.8M2 12h2.5M19.5 12H22M4.2 19.8 6 18M18 6l1.8-1.8"/></svg><svg class="i-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.5 14.2A8.5 8.5 0 1 1 9.8 3.5a7 7 0 0 0 10.7 10.7z"/></svg></button>
+            <a href="../contact.html" class="btn-primary font-semibold px-6 py-3 rounded-full">Contact Us</a>
+        </div>
+        <div class="flex lg:hidden items-center gap-2">
+            <button type="button" class="theme-toggle" aria-label="Switch theme" title="Switch light / dark"><svg class="i-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4.5"/><path d="M12 2v2.5M12 19.5V22M4.2 4.2l1.8 1.8M18 18l1.8 1.8M2 12h2.5M19.5 12H22M4.2 19.8 6 18M18 6l1.8-1.8"/></svg><svg class="i-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.5 14.2A8.5 8.5 0 1 1 9.8 3.5a7 7 0 0 0 10.7 10.7z"/></svg></button>
+            <button class="text-ink" id="menuBtn" aria-label="Menu"><span class="material-symbols-outlined text-xl">menu</span></button>
+        </div>
     </div>
-    <div class="socials"><a href="https://www.linkedin.com/in/code-cortex/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.5h4V21H3zM9.5 9.5h3.8v1.6h.1c.5-1 1.8-2 3.8-2 4 0 4.8 2.6 4.8 6V21h-4v-5.2c0-1.2 0-2.8-1.7-2.8s-2 1.3-2 2.7V21h-4z"/></svg></a><a href="https://x.com/CodeCortexpk" target="_blank" rel="noopener noreferrer" aria-label="X"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24h-6.66l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg></a><a href="https://www.facebook.com/profile.php?id=61579583993304" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M22 12a10 10 0 1 0-11.56 9.88v-6.99H7.9V12h2.54V9.8c0-2.5 1.49-3.89 3.78-3.89 1.09 0 2.24.2 2.24.2v2.46h-1.26c-1.24 0-1.63.77-1.63 1.56V12h2.78l-.44 2.89h-2.34v6.99A10 10 0 0 0 22 12z"/></svg></a></div>
-  </div>
-</div>
+    <div id="mobileMenu" class="hidden lg:hidden bg-tech-charcoal border-b border-white/10 px-margin-page py-4 flex flex-col gap-3">
+            <a href="../index.html" class="nav-link">Home</a>
+            <a href="../projects.html" class="nav-link active">Products</a>
+            <a href="../ai.html" class="nav-link">AI</a>
+            <a href="../about.html" class="nav-link">About</a>
+        <a href="../contact.html" class="btn-primary font-semibold px-6 py-3 rounded-full text-center">Contact Us</a>
+    </div>
+</nav>
 
-<header class="header">
-  <div class="container">
-    <a class="logo" href="../index.html"><img src="../assets/logo.jpeg" alt="" />Code <b>Cortex</b></a>
-    <button class="menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false" aria-controls="nav"><span class="icon" aria-hidden="true">menu</span></button>
-    <nav class="nav" id="nav" aria-label="Main"><a href="../index.html">Home</a><a href="../projects.html" class="active">Products</a><a href="../ai.html">AI</a><a href="../about.html">About</a><a href="../contact.html" class="btn">Contact Us</a></nav>
-  </div>
-</header>
+<main id="main" class="flex-grow pt-14">
 
-<main id="main">
-<section class="banner">
-  <div class="container">
-    <div><a class="crumb" href="../projects.html"><span class="icon" aria-hidden="true">arrow_back</span> All products</a><br /><span class="label">Manufacturing</span><h1>Industrial AI</h1><p class="sub">Detect Problems Early</p><p class="lead">Machine-health monitoring and visual inspection, ready to pilot on your data.</p></div>
-    <div class="art"><div class="icon-art"><span class="icon" aria-hidden="true">precision_manufacturing</span></div></div>
-  </div>
+<section class="project-hero relative overflow-hidden px-margin-page">
+    <canvas class="neuro" aria-hidden="true"></canvas>
+    <span class="material-symbols-outlined hero-glyph" aria-hidden="true">precision_manufacturing</span>
+    <div class="relative max-w-container-max mx-auto py-14">
+        <a href="../projects.html" class="crumb mb-6"><span class="material-symbols-outlined text-sm">arrow_back</span> All Products</a>
+        <span class="eyebrow">Manufacturing</span>
+        <h1 class="font-extrabold text-gradient mt-4" style="font-size:clamp(2.2rem,4vw,3rem);letter-spacing:-.03em;">Industrial AI</h1>
+        <p class="text-lg text-ink mt-3 font-semibold">Detect Problems Early</p>
+        <p class="lede text-lg text-muted mt-5 max-w-3xl leading-relaxed">Machine-health monitoring and visual inspection, ready to pilot on your data.</p>
+    </div>
 </section>
-<section class="section"><div class="container">
-  <div class="section-head reveal"><h2>Key Facts</h2></div>
-  <div class="numbers"><div class="number reveal"><b style="font-size:1.6rem">Early</b><span class="muted" style="font-weight:500">warning before failure</span></div><div class="number reveal"><b style="font-size:1.6rem">Phone</b><span class="muted" style="font-weight:500">camera inspection</span></div><div class="number reveal"><b style="font-size:1.6rem">API</b><span class="muted" style="font-weight:500">+ dashboard included</span></div><div class="number reveal"><b style="font-size:1.6rem">Pilot</b><span class="muted" style="font-weight:500">on your own data</span></div></div>
-</div></section>
 
-<section class="section soft"><div class="container">
-  <div class="section-head reveal"><h2>What It Does</h2></div>
-  <div class="grid g2"><div class="card reveal"><div class="ico"><span class="icon" aria-hidden="true">monitor_heart</span></div><h3>Machine Anomaly Detection</h3><ul><li>Learns normal vibration and temperature behaviour</li><li>Flags unusual patterns with an anomaly score</li><li>Measures precision, recall, false alarms and lead time before failure</li><li>Cleans messy sensor files; maps your column names without code changes</li><li>REST API and live dashboard</li><li>Pilot scope agreed with a smart-factory partner, waiting for their data</li></ul></div><div class="card reveal"><div class="ico"><span class="icon" aria-hidden="true">center_focus_strong</span></div><h3>Visual Defect Inspection</h3><ul><li>Detects six types of steel surface defects</li><li>Works from a phone camera with live scan</li><li>Handles large photos by tiling</li><li>Adapts lab-trained models to phone images</li><li>Annotated results with confidence scores</li><li>Research track: peer-to-peer model sharing between plants (planning stage)</li></ul></div></div>
-  <div class="note reveal"><span class="icon" aria-hidden="true">info</span><span><b>Status:</b> Validated on public benchmark data (NASA IMS bearings, NEU-DET steel), not yet on factory data; the next step is a short pilot on your own plant data to prove value before any larger commitment.</span></div>
-</div></section>
+<section class="px-margin-page max-w-container-max mx-auto pt-4">
+    <div class="grid grid-cols-2 lg:grid-cols-4 gap-4"><div class="tech-card p-5 fade-up"><div class="text-2xl font-extrabold text-ink">Early</div><div class="text-sm text-muted mt-1">warning before failure</div></div><div class="tech-card p-5 fade-up"><div class="text-2xl font-extrabold text-ink">Phone</div><div class="text-sm text-muted mt-1">camera inspection</div></div><div class="tech-card p-5 fade-up"><div class="text-2xl font-extrabold text-ink">API</div><div class="text-sm text-muted mt-1">+ dashboard included</div></div><div class="tech-card p-5 fade-up"><div class="text-2xl font-extrabold text-ink">Pilot</div><div class="text-sm text-muted mt-1">on your own data</div></div></div>
+</section>
 
-<section class="section"><div class="container">
-  <div class="section-head reveal"><h2>Built With</h2></div>
-  <div class="chips" style="justify-content:center"><span class="chip">Python</span><span class="chip">scikit-learn</span><span class="chip">Isolation Forest</span><span class="chip">OpenCV</span><span class="chip">YOLO</span><span class="chip">REST API</span></div>
-</div></section>
-<section class="section"><div class="container"><div class="cta reveal">
-  <h2>Ready to pilot this on your plant data?</h2><p>Tell us about your needs. We start with a short review and a fixed-scope pilot.</p>
-  <div class="btn-row"><a class="btn white" href="../contact.html">Contact Us <span class="icon" aria-hidden="true">arrow_forward</span></a></div>
-</div></div></section>
-<section class="section" style="padding-top:0"><div class="container" style="text-align:center">
-  <p class="muted" style="margin-bottom:1rem;font-weight:600">Other products</p>
-  <div class="chips" style="justify-content:center"><a class="chip" href="erp-v2.html">CC-EMS</a><a class="chip" href="cc-ims.html">CC-IMS</a><a class="chip" href="cc-pos.html">CC-POS</a><a class="chip" href="cleanroute-ai.html">CleanRoute-AI</a><a class="chip" href="safekid.html">SafeKid</a></div>
-</div></section>
+<section class="px-margin-page max-w-container-max mx-auto py-12">
+    <h2 class="text-2xl font-extrabold text-ink mb-8">What It Does</h2>
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-6"><div class="tech-card p-6 fade-up"><span class="material-symbols-outlined text-brand text-3xl mb-4" style="font-variation-settings:'FILL' 1;" aria-hidden="true">monitor_heart</span><h3 class="text-base font-bold text-ink mb-3">Machine Anomaly Detection</h3><ul class="text-sm text-muted leading-relaxed space-y-2 list-disc pl-4"><li>Learns normal vibration and temperature behaviour</li><li>Flags unusual patterns with an anomaly score</li><li>Measures precision, recall, false alarms and lead time before failure</li><li>Cleans messy sensor files; maps your column names without code changes</li><li>REST API and live dashboard</li><li>Pilot scope agreed with a smart-factory partner, waiting for their data</li></ul></div><div class="tech-card p-6 fade-up"><span class="material-symbols-outlined text-brand text-3xl mb-4" style="font-variation-settings:'FILL' 1;" aria-hidden="true">center_focus_strong</span><h3 class="text-base font-bold text-ink mb-3">Visual Defect Inspection</h3><ul class="text-sm text-muted leading-relaxed space-y-2 list-disc pl-4"><li>Detects six types of steel surface defects</li><li>Works from a phone camera with live scan</li><li>Handles large photos by tiling</li><li>Adapts lab-trained models to phone images</li><li>Annotated results with confidence scores</li><li>Research track: peer-to-peer model sharing between plants (planning stage)</li></ul></div></div>
+    <p class="status-note mt-8"><span class="material-symbols-outlined" aria-hidden="true">info</span><span><b>Status:</b> Validated on public benchmark data (NASA IMS bearings, NEU-DET steel), not yet on factory data; the next step is a short pilot on your own plant data to prove value before any larger commitment.</span></p>
+    <div class="mt-8"><h3 class="text-sm font-bold uppercase tracking-widest text-muted mb-3">Built with</h3><div class="flex flex-wrap gap-2"><span class="px-3 py-1.5 rounded-full text-sm font-semibold" style="background:var(--brand-soft);color:var(--brand);">Python</span><span class="px-3 py-1.5 rounded-full text-sm font-semibold" style="background:var(--brand-soft);color:var(--brand);">scikit-learn</span><span class="px-3 py-1.5 rounded-full text-sm font-semibold" style="background:var(--brand-soft);color:var(--brand);">Isolation Forest</span><span class="px-3 py-1.5 rounded-full text-sm font-semibold" style="background:var(--brand-soft);color:var(--brand);">OpenCV</span><span class="px-3 py-1.5 rounded-full text-sm font-semibold" style="background:var(--brand-soft);color:var(--brand);">YOLO</span><span class="px-3 py-1.5 rounded-full text-sm font-semibold" style="background:var(--brand-soft);color:var(--brand);">REST API</span></div></div>
+</section>
+
+<section class="px-margin-page max-w-container-max mx-auto py-14">
+    <div class="cta-panel px-8 py-14 text-center fade-up">
+        <h2 class="font-extrabold text-white mb-4" style="font-size:clamp(1.7rem,2.8vw,2.2rem);letter-spacing:-.02em;">Ready to pilot this on your plant data?</h2>
+        <p class="text-base text-white/70 max-w-2xl mx-auto mb-8">Tell us about your needs. We start with a short review and a fixed-scope pilot.</p>
+        <a href="../contact.html" class="btn-primary font-semibold px-8 py-4 rounded-full inline-flex items-center gap-2">Start a Conversation <span class="material-symbols-outlined">arrow_forward</span></a>
+    </div>
+</section>
+
+<section class="px-margin-page max-w-container-max mx-auto pb-14">
+    <p class="text-sm font-bold text-muted mb-3">Other products</p>
+    <div class="flex flex-wrap gap-3"><a href="erp-v2.html" class="pill">CC-EMS</a> <a href="cc-ims.html" class="pill">CC-IMS</a> <a href="cc-pos.html" class="pill">CC-POS</a> <a href="cleanroute-ai.html" class="pill">CleanRoute-AI</a> <a href="safekid.html" class="pill">SafeKid</a></div>
+</section>
 </main>
 
-<footer class="footer">
-  <div class="container">
-    <div class="cols">
-      <div>
-        <a class="logo" href="../index.html"><img src="../assets/logo.jpeg" alt="" />Code <b>Cortex</b></a>
-        <p>AI-first software studio. Intelligent products, enterprise platforms, AI with human control.</p>
-      </div>
-      <div><h4>Navigate</h4><a href="../index.html">Home</a><a href="../projects.html">Products</a><a href="../ai.html">AI</a><a href="../about.html">About</a><a href="../contact.html">Contact</a></div>
-      <div><h4>Products</h4><a href="../projects/erp-v2.html">CC-EMS</a><a href="../projects/cc-ims.html">CC-IMS</a><a href="../projects/cc-pos.html">CC-POS</a><a href="../projects/cleanroute-ai.html">CleanRoute-AI</a><a href="../projects/safekid.html">SafeKid</a><a href="../projects/industrial-ai.html">Industrial AI</a></div>
-      <div><h4>Help</h4>
-        <div class="line"><span class="icon" aria-hidden="true">mail</span><a href="mailto:info@codecortexdigital.com" style="margin:0">info@codecortexdigital.com</a></div>
-        <div class="line"><span class="icon" aria-hidden="true">call</span><span>+92 315 722 7688</span></div>
-        <div class="line"><span class="icon" aria-hidden="true">location_on</span><span>Islamabad, Pakistan</span></div>
-      </div>
+<footer class="bg-bg-alt border-t border-white/10 w-full">
+    <div class="grid grid-cols-1 md:grid-cols-4 gap-6 px-margin-page py-10 max-w-container-max mx-auto">
+        <div>
+            <div class="flex items-center gap-2 font-extrabold text-xl text-ink mb-4">
+                <img src="../assets/logo.jpeg" alt="Code Cortex" class="w-10 h-10 rounded-full object-cover bg-tech-charcoal ring-2 ring-brand/40 shadow-sm" /> Code<span class="text-brand">Cortex</span>
+            </div>
+            <p class="text-sm text-muted leading-relaxed max-w-xs">AI-first software studio. Intelligent products, enterprise platforms, AI with human control.</p>
+            <div class="flex gap-3 mt-5">
+                <a href="https://www.linkedin.com/in/code-cortex/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" class="w-9 h-9 rounded-full bg-tech-charcoal border border-white/10 flex items-center justify-center text-muted hover:text-brand hover:border-brand transition-colors"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14zM8.34 18.34V9.96H5.67v8.38h2.67zM7 8.78a1.55 1.55 0 1 0 0-3.1 1.55 1.55 0 0 0 0 3.1zm11.34 9.56v-4.59c0-2.45-1.31-3.59-3.06-3.59a2.64 2.64 0 0 0-2.39 1.31v-1.12H10.23v8.38h2.66v-4.43c0-1.17.22-2.3 1.67-2.3 1.43 0 1.45 1.34 1.45 2.39v4.34h2.99z"/></svg></a>
+                <a href="https://x.com/CodeCortexpk" target="_blank" rel="noopener noreferrer" aria-label="X" class="w-9 h-9 rounded-full bg-tech-charcoal border border-white/10 flex items-center justify-center text-muted hover:text-brand hover:border-brand transition-colors"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24h-6.66l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg></a>
+                <a href="https://www.facebook.com/profile.php?id=61579583993304" target="_blank" rel="noopener noreferrer" aria-label="Facebook" class="w-9 h-9 rounded-full bg-tech-charcoal border border-white/10 flex items-center justify-center text-muted hover:text-brand hover:border-brand transition-colors"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M22 12a10 10 0 1 0-11.56 9.88v-6.99H7.9V12h2.54V9.8c0-2.5 1.49-3.89 3.78-3.89 1.09 0 2.24.2 2.24.2v2.46h-1.26c-1.24 0-1.63.77-1.63 1.56V12h2.78l-.44 2.89h-2.34v6.99A10 10 0 0 0 22 12z"/></svg></a>
+            </div>
+        </div>
+        <div class="flex flex-col gap-3">
+            <span class="font-bold text-ink mb-1">Pages</span>
+            <a href="../index.html" class="text-sm text-muted hover:text-brand transition-colors">Home</a>
+            <a href="../projects.html" class="text-sm text-muted hover:text-brand transition-colors">Products</a>
+            <a href="../ai.html" class="text-sm text-muted hover:text-brand transition-colors">AI</a>
+            <a href="../about.html" class="text-sm text-muted hover:text-brand transition-colors">About</a>
+            <a href="../contact.html" class="text-sm text-muted hover:text-brand transition-colors">Contact</a>
+        </div>
+        <div class="flex flex-col gap-3">
+            <span class="font-bold text-ink mb-1">Products</span>
+            <a href="../projects/erp-v2.html" class="text-sm text-muted hover:text-brand transition-colors">CC-EMS</a>
+            <a href="../projects/cc-ims.html" class="text-sm text-muted hover:text-brand transition-colors">CC-IMS</a>
+            <a href="../projects/cc-pos.html" class="text-sm text-muted hover:text-brand transition-colors">CC-POS</a>
+            <a href="../projects/cleanroute-ai.html" class="text-sm text-muted hover:text-brand transition-colors">CleanRoute-AI</a>
+            <a href="../projects/safekid.html" class="text-sm text-muted hover:text-brand transition-colors">SafeKid</a>
+            <a href="../projects/industrial-ai.html" class="text-sm text-muted hover:text-brand transition-colors">Industrial AI</a>
+        </div>
+        <div class="flex flex-col gap-3">
+            <span class="font-bold text-ink mb-1">Contact</span>
+            <a href="mailto:info@codecortexdigital.com" class="text-sm text-muted hover:text-brand transition-colors">info@codecortexdigital.com</a>
+            <span class="text-sm text-muted">+92 315 722 7688</span>
+            <span class="text-sm text-muted">Islamabad, Pakistan</span>
+        </div>
     </div>
-    <div class="bottom">
-      <span>© 2026 Code Cortex (SMC-Pvt.) Ltd. · SECP · FBR · PSEB registered</span>
-      <div class="socials"><a href="https://www.linkedin.com/in/code-cortex/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.5h4V21H3zM9.5 9.5h3.8v1.6h.1c.5-1 1.8-2 3.8-2 4 0 4.8 2.6 4.8 6V21h-4v-5.2c0-1.2 0-2.8-1.7-2.8s-2 1.3-2 2.7V21h-4z"/></svg></a><a href="https://x.com/CodeCortexpk" target="_blank" rel="noopener noreferrer" aria-label="X"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24h-6.66l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg></a><a href="https://www.facebook.com/profile.php?id=61579583993304" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M22 12a10 10 0 1 0-11.56 9.88v-6.99H7.9V12h2.54V9.8c0-2.5 1.49-3.89 3.78-3.89 1.09 0 2.24.2 2.24.2v2.46h-1.26c-1.24 0-1.63.77-1.63 1.56V12h2.78l-.44 2.89h-2.34v6.99A10 10 0 0 0 22 12z"/></svg></a></div>
+    <div class="px-margin-page py-6 text-center text-sm text-muted max-w-container-max mx-auto border-t border-white/5">
+        © 2026 Code Cortex (SMC-Pvt.) Ltd. · SECP · FBR · PSEB registered
     </div>
-  </div>
 </footer>
 
-<script src="../js/site.js?v=20261214s"></script>
+<script src="../js/main.js?v=20261214j"></script>
+<script src="../js/hero.js?v=20261214j" defer></script>
 </body>
 </html>
