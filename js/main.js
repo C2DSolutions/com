@@ -168,8 +168,12 @@
 
         var mx = -100, my = -100, rx = -100, ry = -100, ccStarted = false;
         var ccHoverSel = 'a, button, input, textarea, select, label, summary, [role="button"], [data-cursor], .ctab';
-        var ccLoop = function () {
-            rx += (mx - rx) * 0.15; ry += (my - ry) * 0.15;
+        var ccLast = 0;
+        var ccLoop = function (now) {
+            /* frame-rate independent follow: ~35% of the gap per 60 Hz frame */
+            var dt = ccLast ? Math.min(now - ccLast, 64) : 16.7; ccLast = now;
+            var k = 1 - Math.pow(0.65, dt / 16.7);
+            rx += (mx - rx) * k; ry += (my - ry) * k;
             ccRing.style.left = rx + 'px'; ccRing.style.top = ry + 'px';
             requestAnimationFrame(ccLoop);
         };
