@@ -1417,3 +1417,10 @@ html[data-theme="light"] .founder-ring { background: conic-gradient(from var(--a
 .about-frame.office::after { border-radius: 22px; }
 .about-frame.office img { border-radius: 22px; clip-path: none; transform: none; }
 html[data-theme="light"] .about-frame.office { background: conic-gradient(from var(--ang, 0deg), #00774a, #2fa874, #0f8f6a, #7fd1a8, #00774a); }
+
+/* Light theme: same mint banner on pages without a big hero (Products, AI, Contact) */
+html[data-theme="light"] main:not(:has(.hero-v2, .project-hero)) {
+  background:
+    linear-gradient(180deg, transparent 0, transparent 560px, var(--bg) 820px),
+    linear-gradient(135deg, #cfe7dc 0%, #e4f2eb 60%, #f1f8f4 100%);
+  background-size: 100% 820px; background-repeat: no-repeat; }
