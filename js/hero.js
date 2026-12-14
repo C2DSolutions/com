@@ -4,6 +4,9 @@
 (function () {
     'use strict';
     var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    /* The pointer network is part of the brand, so it runs even when the device asks for
+       reduced motion (e.g. Windows 'Animation effects' off). Other motion still respects it. */
+    var netStill = false;
 
     /* ---------- Neural canvas ---------- */
     [].slice.call(document.querySelectorAll('canvas.neuro')).forEach(function (canvas) {
@@ -38,7 +41,7 @@
             var link = W < 700 ? 95 : 135, i, j, a, b, dx, dy, d, al;
             for (i = 0; i < nodes.length; i++) {
                 a = nodes[i];
-                if (!reduce) {
+                if (!netStill) {
                     a.x += a.vx; a.y += a.vy;
                     if (a.x < -20) a.x = W + 20; else if (a.x > W + 20) a.x = -20;
                     if (a.y < -20) a.y = H + 20; else if (a.y > H + 20) a.y = -20;
@@ -54,7 +57,7 @@
                         ctx.strokeStyle = 'rgba(' + a.c + ',' + al.toFixed(3) + ')';
                         ctx.lineWidth = LT ? 1 : .8;
                         ctx.beginPath(); ctx.moveTo(a.x, a.y); ctx.lineTo(b.x, b.y); ctx.stroke();
-                        if (!reduce && pulses.length < 7 && Math.random() < .0009) pulses.push({ a: a, b: b, t: 0, c: a.c });
+                        if (!netStill && pulses.length < 7 && Math.random() < .0009) pulses.push({ a: a, b: b, t: 0, c: a.c });
                     }
                 }
                 if (mouse.on) {
@@ -85,7 +88,7 @@
         }
 
         function loop() { draw(); raf = running ? requestAnimationFrame(loop) : 0; }
-        function start() { if (!running && !reduce) { running = true; raf = requestAnimationFrame(loop); } }
+        function start() { if (!running && !netStill) { running = true; raf = requestAnimationFrame(loop); } }
         function stop() { running = false; if (raf) { cancelAnimationFrame(raf); raf = 0; } }
 
         resize(); draw();
@@ -149,7 +152,7 @@
        Only drawn near the pointer, so the rest of the page stays clean. Active everywhere on
        the home page, including the hero. Mouse/trackpad only. */
     var fine = window.matchMedia('(hover: hover) and (pointer: fine)').matches;
-    if (document.getElementById('cortexConsole') && fine && !reduce) {
+    if (document.getElementById('cortexConsole') && fine) {
         var heroSec = document.querySelector('.hero-v3');
         var pc = document.createElement('canvas');
         pc.className = 'page-web'; pc.setAttribute('aria-hidden', 'true');

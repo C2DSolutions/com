@@ -1402,4 +1402,3 @@ html[data-theme="light"] footer, html[data-theme="light"] footer.bg-bg-alt { bac
 
 /* Page-wide web around the resting pointer (home page, created by hero.js) */
 canvas.page-web { position: fixed; inset: 0; width: 100vw; height: 100vh; z-index: 45; pointer-events: none; }
-@media (prefers-reduced-motion: reduce) { canvas.page-web { display: none; } }
