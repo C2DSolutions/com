@@ -44,7 +44,7 @@
                     if (a.y < -20) a.y = H + 20; else if (a.y > H + 20) a.y = -20;
                     if (mouse.on) {            /* nodes lean toward the pointer */
                         dx = mouse.x - a.x; dy = mouse.y - a.y; d = Math.sqrt(dx * dx + dy * dy);
-                        if (d < 190 && d > 1) { a.x += dx / d * .55; a.y += dy / d * .55; }
+                        if (d < 240 && d > 1) { a.x += dx / d * .9; a.y += dy / d * .9; }
                     }
                 }
                 for (j = i + 1; j < nodes.length; j++) {
@@ -59,8 +59,8 @@
                 }
                 if (mouse.on) {
                     dx = mouse.x - a.x; dy = mouse.y - a.y; d = Math.sqrt(dx * dx + dy * dy);
-                    if (d < 170) {
-                        al = (1 - d / 170) * (LT ? .8 : .6);
+                    if (d < 230) {
+                        al = (1 - d / 230) * (LT ? .85 : .7);
                         ctx.strokeStyle = 'rgba(' + (document.documentElement.getAttribute('data-theme') === 'light' ? '98,71,230' : '255,255,255') + ',' + al.toFixed(3) + ')';
                         ctx.lineWidth = LT ? 1.2 : .9;
                         ctx.beginPath(); ctx.moveTo(a.x, a.y); ctx.lineTo(mouse.x, mouse.y); ctx.stroke();
