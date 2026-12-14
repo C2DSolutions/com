@@ -1196,3 +1196,37 @@ input:focus, textarea:focus, select:focus { border-color: #b9aeff !important; bo
     radial-gradient(760px 540px at 96% 72%, rgba(255,111,174,.20), transparent 68%),
     radial-gradient(50% 60% at 16% 52%, rgba(7,6,15,.16), transparent 72%); }
 .hero-v3 .neuro { opacity: .9; }
+
+/* ============================================================
+   Simplified site (Dec 2026) — one topic per page
+   ============================================================ */
+/* Home hero without the product console */
+.hero-v3.hero-solo .hero-grid { grid-template-columns: 1fr !important; }
+.hero-v3.hero-solo .hero-copy { max-width: 56rem; }
+.hero-v3.hero-solo .hero-sub { max-width: 44rem; }
+.stat-bar.stat-bar-3 { grid-template-columns: repeat(3, 1fr); }
+.stat-bar.stat-bar-3 > div { border-bottom: 0; }
+.stat-bar.stat-bar-3 > div:last-child { border-right: 0; }
+
+/* Timelines with 5 steps */
+@media (min-width: 900px) { .timeline.n5 { grid-template-columns: repeat(5, 1fr); } }
+
+/* AI band on home */
+.ai-band { display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 1.5rem 3rem; }
+
+/* Honest status line */
+.status-note { display: flex; gap: .6rem; align-items: flex-start; padding: .9rem 1.1rem; border-radius: 14px;
+  background: rgba(47,232,208,.06); border: 1px solid rgba(47,232,208,.22); color: var(--muted); font-size: .9rem; line-height: 1.6; }
+.status-note .material-symbols-outlined { color: #2fe8d0; font-size: 1.2rem; flex-shrink: 0; margin-top: .1rem; }
+.status-note b { color: var(--ink, #e8eaed); }
+
+/* Earlier builds: compact list */
+.earlier-list { display: grid; grid-template-columns: 1fr; gap: .5rem; }
+@media (min-width: 768px) { .earlier-list { grid-template-columns: 1fr 1fr; } }
+.earlier-item { display: flex; align-items: center; gap: .8rem; padding: .85rem 1.1rem; border-radius: 12px;
+  border: 1px solid var(--border); background: rgba(17,15,32,.5); text-decoration: none; transition: border-color .2s, transform .2s; }
+.earlier-item b { color: var(--ink, #e8eaed); font-weight: 700; white-space: nowrap; }
+.earlier-item span:not(.material-symbols-outlined) { color: var(--muted); font-size: .88rem; flex: 1; }
+.earlier-item .material-symbols-outlined { color: var(--brand); font-size: 1.1rem; }
+.earlier-item:hover { border-color: var(--brand); transform: translateX(3px); }
+a.pill { text-decoration: none; }

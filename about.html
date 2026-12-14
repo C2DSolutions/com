@@ -3,17 +3,22 @@
 <head>
 <meta charset="utf-8" />
 <meta content="width=device-width, initial-scale=1.0" name="viewport" />
-<title>About &amp; Team | Code Cortex</title>
-<meta name="description" content="Code Cortex is a Pakistan-based AI-first software studio engineering enterprise-grade intelligence for businesses worldwide." />
+<title>About — Code Cortex</title>
+<meta name="description" content="Code Cortex is an AI-first software studio in Pakistan: a small team building real products, honest about what is proven." />
 <link rel="icon" href="favicon.ico" sizes="any" />
 <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png" />
 <link rel="apple-touch-icon" href="apple-touch-icon.png" />
 <meta name="theme-color" content="#07060f" />
+<meta property="og:title" content="About — Code Cortex" />
+<meta property="og:description" content="Code Cortex is an AI-first software studio in Pakistan: a small team building real products, honest about what is proven." />
+<meta property="og:type" content="website" />
+<meta property="og:image" content="https://codecortexdigital.com/assets/home1.jpg" />
+<meta name="twitter:card" content="summary_large_image" />
 <script src="https://cdn.tailwindcss.com"></script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
-    <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
 <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet" />
 <script>
     tailwind.config = {
@@ -26,23 +31,23 @@
         } }
     }
 </script>
-<link rel="stylesheet" href="css/style.css?v=20261128" />
+<link rel="canonical" href="https://codecortexdigital.com/about.html" />
+<link rel="stylesheet" href="css/style.css?v=20261214" />
 </head>
 <body class="font-sans text-ink bg-bg min-h-screen flex flex-col overflow-x-hidden">
+<a href="#main" class="sr-only focus:not-sr-only focus:fixed focus:top-3 focus:left-3 focus:z-[100] focus:bg-brand focus:text-black focus:px-4 focus:py-2 focus:rounded-full font-bold">Skip to content</a>
 
 <nav id="siteHeader" class="fixed top-0 w-full z-50 bg-tech-navy/80 backdrop-blur-md border-b border-white/10 transition-shadow duration-300">
     <div class="flex justify-between items-center h-20 px-margin-page max-w-container-max mx-auto">
         <a href="index.html" class="flex items-center gap-2 font-extrabold text-xl tracking-tight text-ink">
-            <img src="assets/logo.jpeg" alt="Code Cortex" class="w-11 h-11 rounded-full object-cover bg-tech-charcoal ring-2 ring-brand/30 shadow-sm" />
+            <img src="assets/logo.jpeg" alt="Code Cortex" class="w-11 h-11 rounded-full object-cover bg-tech-charcoal ring-2 ring-brand/40 shadow-sm" />
             Code<span class="text-brand">Cortex</span>
         </a>
         <div class="hidden lg:flex items-center gap-6">
             <a href="index.html" class="nav-link">Home</a>
-            <a href="projects.html" class="nav-link">Projects</a>
-            <a href="solutions.html" class="nav-link">Solutions</a>
-            <a href="platform.html" class="nav-link">Platform</a>
+            <a href="projects.html" class="nav-link">Products</a>
+            <a href="ai.html" class="nav-link">AI</a>
             <a href="about.html" class="nav-link active">About</a>
-            <a href="insights.html" class="nav-link">Insights</a>
         </div>
         <div class="hidden lg:flex items-center gap-3">
             <a href="contact.html" class="btn-primary font-semibold px-6 py-3 rounded-full">Contact Us</a>
@@ -50,83 +55,44 @@
         <button class="lg:hidden text-ink" id="menuBtn" aria-label="Menu"><span class="material-symbols-outlined text-xl">menu</span></button>
     </div>
     <div id="mobileMenu" class="hidden lg:hidden bg-tech-charcoal border-b border-white/10 px-margin-page py-4 flex flex-col gap-3">
-        <a href="index.html" class="nav-link">Home</a>
-        <a href="projects.html" class="nav-link">Projects</a>
-        <a href="solutions.html" class="nav-link">Solutions</a>
-        <a href="platform.html" class="nav-link">Platform</a>
-        <a href="about.html" class="nav-link">About</a>
-        <a href="insights.html" class="nav-link">Insights</a>
+            <a href="index.html" class="nav-link">Home</a>
+            <a href="projects.html" class="nav-link">Products</a>
+            <a href="ai.html" class="nav-link">AI</a>
+            <a href="about.html" class="nav-link active">About</a>
         <a href="contact.html" class="btn-primary font-semibold px-6 py-3 rounded-full text-center">Contact Us</a>
     </div>
 </nav>
 
-<main class="flex-grow pt-12">
+<main id="main" class="flex-grow pt-14">
 
-<!-- ── HERO ────────────────────────────────────────────── -->
 <section class="hero-v2 about-hero relative overflow-hidden px-margin-page">
     <canvas class="neuro" aria-hidden="true"></canvas>
     <div class="hero-veil" aria-hidden="true"></div>
     <div class="max-w-container-max mx-auto about-grid">
         <div class="fade-up">
             <span class="eyebrow live-eyebrow"><i class="pulse-dot"></i>Who We Are</span>
-            <h1 class="font-extrabold text-ink mt-5">Engineering Intelligence<br /><span class="text-gradient">for Modern Enterprises.</span></h1>
-            <p class="about-lede">Code Cortex is an Islamabad-based software studio delivering AI-first solutions, enterprise software and digital transformation for clients worldwide. We pair deep technical expertise with business strategy to deliver measurable results.</p>
+            <h1 class="font-extrabold text-ink mt-5">Small Team.<br /><span class="text-gradient">Real Products.</span></h1>
+            <p class="about-lede">Code Cortex is an AI-first software studio in Pakistan. We build and run our own products for schools, companies, shops, cities and factories, and we are honest about what is proven and what is still being tested.</p>
             <div class="hero-cta">
                 <a href="contact.html" class="btn-primary font-semibold px-8 py-4 rounded-full inline-flex items-center gap-2">Work With Us <span class="material-symbols-outlined">arrow_forward</span></a>
-                <a href="projects.html" class="btn-outline font-semibold px-8 py-4 rounded-full">See Our Work</a>
+                <a href="projects.html" class="btn-outline font-semibold px-8 py-4 rounded-full">See Our Products</a>
             </div>
         </div>
         <div class="about-visual fade-up">
-            <div class="about-frame"><img src="assets/about.png" alt="The Code Cortex engineering team at work" loading="eager" /></div>
-            <span class="abadge b1"><b>35+</b> Projects</span>
-            <span class="abadge b2"><b>6</b> Industries</span>
-            <span class="abadge b3"><b>23</b> Languages in our ERP</span>
+            <div class="about-frame"><img src="assets/about.png" alt="The Code Cortex team at work" loading="eager" /></div>
         </div>
     </div>
 </section>
 
-
-<!-- ── STATS BAND ────────────────────────────────────── -->
-<section class="band bg-bg-alt border-y border-white/10">
-    <div class="px-margin-page max-w-container-max mx-auto py-10 grid grid-cols-2 lg:grid-cols-4 gap-6">
-        <div class="text-center fade-up"><div class="text-4xl font-extrabold text-brand">35+</div><div class="text-sm text-muted font-semibold mt-2">Projects</div></div>
-        <div class="text-center fade-up"><div class="text-4xl font-extrabold text-brand">6</div><div class="text-sm text-muted font-semibold mt-2">Industries</div></div>
-        <div class="text-center fade-up"><div class="text-4xl font-extrabold text-brand">23</div><div class="text-sm text-muted font-semibold mt-2">Languages in our ERP</div></div>
-        <div class="text-center fade-up"><div class="text-4xl font-extrabold text-brand">AI</div><div class="text-sm text-muted font-semibold mt-2">Built into every product</div></div>
-    </div>
-</section>
-
-<!-- ── CORE VALUES ────────────────────────────────────── -->
-<section class="px-margin-page max-w-container-max mx-auto py-10">
+<section class="px-margin-page max-w-container-max mx-auto py-14">
     <div class="sec-head fade-up">
-        <span class="eyebrow">Core Values</span>
-        <h2 class="font-extrabold text-ink mt-4" style="font-size:clamp(1.7rem,2.6vw,2.1rem);letter-spacing:-.02em;">The Principles That Drive Us</h2>
+        <span class="eyebrow">Why Us</span>
+        <h2 class="font-extrabold text-ink mt-4">Why Companies Choose Code Cortex</h2>
+        <p class="text-muted mt-4">Small team, real products, honest about what is proven.</p>
     </div>
-    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
-        <div class="tech-card p-6 text-center fade-up">
-            <span class="material-symbols-outlined text-brand text-4xl mb-4" style="font-variation-settings:'FILL' 1;">lightbulb</span>
-            <h3 class="text-base font-bold text-ink mb-2">AI-First Mindset</h3>
-            <p class="text-sm text-muted leading-relaxed">Intelligence is designed into every product from the start, not added later.</p>
-        </div>
-        <div class="tech-card p-6 text-center fade-up">
-            <span class="material-symbols-outlined text-brand text-4xl mb-4" style="font-variation-settings:'FILL' 1;">diamond</span>
-            <h3 class="text-base font-bold text-ink mb-2">Craftsmanship</h3>
-            <p class="text-sm text-muted leading-relaxed">Rigorous engineering standards from prototype through production.</p>
-        </div>
-        <div class="tech-card p-6 text-center fade-up">
-            <span class="material-symbols-outlined text-brand text-4xl mb-4" style="font-variation-settings:'FILL' 1;">speed</span>
-            <h3 class="text-base font-bold text-ink mb-2">Performance</h3>
-            <p class="text-sm text-muted leading-relaxed">Systems engineered to scale reliably as your business grows.</p>
-        </div>
-        <div class="tech-card p-6 text-center fade-up">
-            <span class="material-symbols-outlined text-brand text-4xl mb-4" style="font-variation-settings:'FILL' 1;">security</span>
-            <h3 class="text-base font-bold text-ink mb-2">Reliability</h3>
-            <p class="text-sm text-muted leading-relaxed">Dependable quality and strong protection for your data.</p>
-        </div>
-    </div>
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6"><div class="tech-card p-6 fade-up"><span class="material-symbols-outlined text-brand text-3xl mb-4" style="font-variation-settings:'FILL' 1;" aria-hidden="true">deployed_code</span><h3 class="text-base font-bold text-ink mb-3">We Build Our Own Products</h3><ul class="text-sm text-muted leading-relaxed space-y-2 list-disc pl-4"><li>We run real platforms, so we know what it takes to ship and support software</li><li>Your project starts from proven building blocks, not a blank page</li></ul></div><div class="tech-card p-6 fade-up"><span class="material-symbols-outlined text-brand text-3xl mb-4" style="font-variation-settings:'FILL' 1;" aria-hidden="true">verified_user</span><h3 class="text-base font-bold text-ink mb-3">AI With Human Control</h3><ul class="text-sm text-muted leading-relaxed space-y-2 list-disc pl-4"><li>AI drafts, scores and flags; a person approves before anything takes effect</li><li>Every AI action is recorded, limited and can be switched off</li></ul></div><div class="tech-card p-6 fade-up"><span class="material-symbols-outlined text-brand text-3xl mb-4" style="font-variation-settings:'FILL' 1;" aria-hidden="true">shield</span><h3 class="text-base font-bold text-ink mb-3">Solid Foundations</h3><ul class="text-sm text-muted leading-relaxed space-y-2 list-disc pl-4"><li>Role-based access, audit logs and two-factor sign-in</li><li>School and company data kept apart, with automated cross-tenant tests</li><li>Backups, deployment guides and documented APIs</li></ul></div><div class="tech-card p-6 fade-up"><span class="material-symbols-outlined text-brand text-3xl mb-4" style="font-variation-settings:'FILL' 1;" aria-hidden="true">engineering</span><h3 class="text-base font-bold text-ink mb-3">Direct Access to Engineers</h3><ul class="text-sm text-muted leading-relaxed space-y-2 list-disc pl-4"><li>Founder and engineers on every project</li><li>Weekly check-ins, clear milestones</li><li>No layers of account managers</li></ul></div><div class="tech-card p-6 fade-up"><span class="material-symbols-outlined text-brand text-3xl mb-4" style="font-variation-settings:'FILL' 1;" aria-hidden="true">trending_up</span><h3 class="text-base font-bold text-ink mb-3">Start Small, Grow With Us</h3><ul class="text-sm text-muted leading-relaxed space-y-2 list-disc pl-4"><li>A small paid milestone to prove fit first</li><li>Project, dedicated-team or long-term models</li><li>Ongoing maintenance and support</li></ul></div><div class="tech-card p-6 fade-up"><span class="material-symbols-outlined text-brand text-3xl mb-4" style="font-variation-settings:'FILL' 1;" aria-hidden="true">public</span><h3 class="text-base font-bold text-ink mb-3">Built for Emerging and Global Markets</h3><ul class="text-sm text-muted leading-relaxed space-y-2 list-disc pl-4"><li>School ERP interface in 23 languages; Urdu and Arabic right-to-left</li><li>Local tax, payment and workflow needs</li><li>Cost-efficient delivery from Pakistan</li></ul></div></div>
 </section>
 
-<!-- ── TEAM ───────────────────────────────────────────── -->
 <section class="bg-bg-alt py-10">
     <div class="px-margin-page max-w-container-max mx-auto">
         <div class="sec-head fade-up">
@@ -153,17 +119,12 @@
         </div>
     </div>
 </section>
-<!-- Doctrine (contour-style) -->
-<section class="px-margin-page max-w-container-max mx-auto py-10">
-    <div class="doctrine rounded-2xl px-8 py-10 fade-up">
-        <p class="text-center text-sm font-bold uppercase tracking-[.18em] text-brand mb-2">How We Work With You</p>
-        <p class="text-center text-sm text-muted mb-10">A low-risk path from idea to production.</p>
-        <div class="grid grid-cols-2 lg:grid-cols-4 gap-6">
-                        <div class="step"><div class="ix">1</div><h4 class="font-bold text-ink">Understand</h4><p class="text-sm text-muted mt-2">Short review of your system, data and goals.</p></div>
-            <div class="step"><div class="ix">2</div><h4 class="font-bold text-ink">Pilot</h4><p class="text-sm text-muted mt-2">One agreed piece of work with a fixed scope, price and written acceptance tests.</p></div>
-            <div class="step"><div class="ix">3</div><h4 class="font-bold text-ink">Build</h4><p class="text-sm text-muted mt-2">Weekly check-ins, clear milestones, modular architecture.</p></div>
-            <div class="step"><div class="ix">4</div><h4 class="font-bold text-ink">Support</h4><p class="text-sm text-muted mt-2">Deployment, documentation, handover and ongoing maintenance.</p></div>
-        </div>
+
+<section class="px-margin-page max-w-container-max mx-auto py-14">
+    <div class="cta-panel px-8 py-14 text-center fade-up">
+        <h2 class="font-extrabold text-white mb-4" style="font-size:clamp(1.7rem,2.8vw,2.2rem);letter-spacing:-.02em;">Let's Build Something Intelligent</h2>
+        <p class="text-base text-white/70 max-w-2xl mx-auto mb-8">Founder and engineers on every project. Start with a short call.</p>
+        <a href="contact.html" class="btn-primary font-semibold px-8 py-4 rounded-full inline-flex items-center gap-2">Start a Conversation <span class="material-symbols-outlined">arrow_forward</span></a>
     </div>
 </section>
 
@@ -171,11 +132,11 @@
 
 <footer class="bg-bg-alt border-t border-white/10 w-full">
     <div class="grid grid-cols-1 md:grid-cols-4 gap-6 px-margin-page py-10 max-w-container-max mx-auto">
-        <div class="md:col-span-1">
+        <div>
             <div class="flex items-center gap-2 font-extrabold text-xl text-ink mb-4">
-                <img src="assets/logo.jpeg" alt="Code Cortex" class="w-10 h-10 rounded-full object-cover bg-tech-charcoal ring-2 ring-brand/30 shadow-sm" /> Code<span class="text-brand">Cortex</span>
+                <img src="assets/logo.jpeg" alt="Code Cortex" class="w-10 h-10 rounded-full object-cover bg-tech-charcoal ring-2 ring-brand/40 shadow-sm" /> Code<span class="text-brand">Cortex</span>
             </div>
-            <p class="text-sm text-muted leading-relaxed max-w-xs">AI-powered software engineering for the modern world. Building tomorrow's solutions, today.</p>
+            <p class="text-sm text-muted leading-relaxed max-w-xs">AI-first software studio. Intelligent products, enterprise platforms, AI with human control.</p>
             <div class="flex gap-3 mt-5">
                 <a href="https://www.linkedin.com/in/code-cortex/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" class="w-9 h-9 rounded-full bg-tech-charcoal border border-white/10 flex items-center justify-center text-muted hover:text-brand hover:border-brand transition-colors"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14zM8.34 18.34V9.96H5.67v8.38h2.67zM7 8.78a1.55 1.55 0 1 0 0-3.1 1.55 1.55 0 0 0 0 3.1zm11.34 9.56v-4.59c0-2.45-1.31-3.59-3.06-3.59a2.64 2.64 0 0 0-2.39 1.31v-1.12H10.23v8.38h2.66v-4.43c0-1.17.22-2.3 1.67-2.3 1.43 0 1.45 1.34 1.45 2.39v4.34h2.99z"/></svg></a>
                 <a href="https://x.com/CodeCortexpk" target="_blank" rel="noopener noreferrer" aria-label="X" class="w-9 h-9 rounded-full bg-tech-charcoal border border-white/10 flex items-center justify-center text-muted hover:text-brand hover:border-brand transition-colors"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24h-6.66l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg></a>
@@ -183,43 +144,35 @@
             </div>
         </div>
         <div class="flex flex-col gap-3">
-            <span class="font-bold text-ink mb-1">Navigate</span>
+            <span class="font-bold text-ink mb-1">Pages</span>
             <a href="index.html" class="text-sm text-muted hover:text-brand transition-colors">Home</a>
-            <a href="projects.html" class="text-sm text-muted hover:text-brand transition-colors">Projects</a>
-            <a href="solutions.html" class="text-sm text-muted hover:text-brand transition-colors">Solutions</a>
-            <a href="platform.html" class="text-sm text-muted hover:text-brand transition-colors">Platform</a>
-        </div>
-        <div class="flex flex-col gap-3">
-            <span class="font-bold text-ink mb-1">Company</span>
+            <a href="projects.html" class="text-sm text-muted hover:text-brand transition-colors">Products</a>
+            <a href="ai.html" class="text-sm text-muted hover:text-brand transition-colors">AI</a>
             <a href="about.html" class="text-sm text-muted hover:text-brand transition-colors">About</a>
-            <a href="insights.html" class="text-sm text-muted hover:text-brand transition-colors">Insights</a>
             <a href="contact.html" class="text-sm text-muted hover:text-brand transition-colors">Contact</a>
         </div>
         <div class="flex flex-col gap-3">
+            <span class="font-bold text-ink mb-1">Products</span>
+            <a href="projects/erp-v2.html" class="text-sm text-muted hover:text-brand transition-colors">CC-EMS</a>
+            <a href="projects/cc-ims.html" class="text-sm text-muted hover:text-brand transition-colors">CC-IMS</a>
+            <a href="projects/cc-pos.html" class="text-sm text-muted hover:text-brand transition-colors">CC-POS</a>
+            <a href="projects/cleanroute-ai.html" class="text-sm text-muted hover:text-brand transition-colors">CleanRoute-AI</a>
+            <a href="projects/safekid.html" class="text-sm text-muted hover:text-brand transition-colors">SafeKid</a>
+            <a href="projects/industrial-ai.html" class="text-sm text-muted hover:text-brand transition-colors">Industrial AI</a>
+        </div>
+        <div class="flex flex-col gap-3">
             <span class="font-bold text-ink mb-1">Contact</span>
-            <span class="text-sm text-muted">info@codecortexdigital.com</span>
+            <a href="mailto:info@codecortexdigital.com" class="text-sm text-muted hover:text-brand transition-colors">info@codecortexdigital.com</a>
             <span class="text-sm text-muted">+92 315 722 7688</span>
             <span class="text-sm text-muted">Islamabad, Pakistan</span>
         </div>
     </div>
-    <div class="border-t border-white/10 px-margin-page py-6 text-center text-sm text-muted max-w-container-max mx-auto">
-        © 2026 Code Cortex (SMC-Pvt.) Ltd. · All rights reserved · Innovating with AI
+    <div class="px-margin-page py-6 text-center text-sm text-muted max-w-container-max mx-auto border-t border-white/5">
+        © 2026 Code Cortex (SMC-Pvt.) Ltd. · SECP · FBR · PSEB registered
     </div>
 </footer>
 
-<script src="js/main.js?v=20261128"></script>
-<script src="js/hero.js?v=20261112" defer></script>
+<script src="js/main.js?v=20261214"></script>
+<script src="js/hero.js?v=20261214" defer></script>
 </body>
 </html>
-
-
-
-
-
-
-
-
-
-
-
-
