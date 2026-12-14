@@ -1399,3 +1399,7 @@ html[data-theme="light"] .founder-link:hover { color: var(--ink); }
 html[data-theme="light"] .abadge { color: var(--ink); background: rgba(255,255,255,.92); }
 html[data-theme="light"] .about-frame { box-shadow: 0 30px 70px rgba(40,25,110,.18); }
 html[data-theme="light"] footer, html[data-theme="light"] footer.bg-bg-alt { background: #16142a !important; }
+
+/* Page-wide web around the resting pointer (home page, created by hero.js) */
+canvas.page-web { position: fixed; inset: 0; width: 100vw; height: 100vh; z-index: 45; pointer-events: none; }
+@media (prefers-reduced-motion: reduce) { canvas.page-web { display: none; } }
