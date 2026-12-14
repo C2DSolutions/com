@@ -34,6 +34,7 @@
 
         function draw() {
             ctx.clearRect(0, 0, W, H);
+            var LT = document.documentElement.getAttribute('data-theme') === 'light';   /* stronger dots and lines on the light background */
             var link = W < 700 ? 95 : 135, i, j, a, b, dx, dy, d, al;
             for (i = 0; i < nodes.length; i++) {
                 a = nodes[i];
@@ -49,9 +50,9 @@
                 for (j = i + 1; j < nodes.length; j++) {
                     b = nodes[j]; dx = a.x - b.x; dy = a.y - b.y; d = Math.sqrt(dx * dx + dy * dy);
                     if (d < link) {
-                        al = (1 - d / link) * .38;
+                        al = (1 - d / link) * (LT ? .6 : .38);
                         ctx.strokeStyle = 'rgba(' + a.c + ',' + al.toFixed(3) + ')';
-                        ctx.lineWidth = .8;
+                        ctx.lineWidth = LT ? 1 : .8;
                         ctx.beginPath(); ctx.moveTo(a.x, a.y); ctx.lineTo(b.x, b.y); ctx.stroke();
                         if (!reduce && pulses.length < 7 && Math.random() < .0009) pulses.push({ a: a, b: b, t: 0, c: a.c });
                     }
@@ -59,9 +60,9 @@
                 if (mouse.on) {
                     dx = mouse.x - a.x; dy = mouse.y - a.y; d = Math.sqrt(dx * dx + dy * dy);
                     if (d < 170) {
-                        al = (1 - d / 170) * .6;
+                        al = (1 - d / 170) * (LT ? .8 : .6);
                         ctx.strokeStyle = 'rgba(' + (document.documentElement.getAttribute('data-theme') === 'light' ? '98,71,230' : '255,255,255') + ',' + al.toFixed(3) + ')';
-                        ctx.lineWidth = .9;
+                        ctx.lineWidth = LT ? 1.2 : .9;
                         ctx.beginPath(); ctx.moveTo(a.x, a.y); ctx.lineTo(mouse.x, mouse.y); ctx.stroke();
                     }
                 }
@@ -70,7 +71,7 @@
                 a = nodes[i];
                 ctx.fillStyle = 'rgba(' + a.c + ',.9)';
                 ctx.shadowColor = 'rgba(' + a.c + ',.9)'; ctx.shadowBlur = 8;
-                ctx.beginPath(); ctx.arc(a.x, a.y, a.r, 0, 6.2832); ctx.fill();
+                ctx.beginPath(); ctx.arc(a.x, a.y, LT ? a.r * 1.4 : a.r, 0, 6.2832); ctx.fill();
             }
             ctx.shadowBlur = 0;
             /* signals travelling along links, like neurons firing */
