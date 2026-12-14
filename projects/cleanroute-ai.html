@@ -3,12 +3,17 @@
 <head>
 <meta charset="utf-8" />
 <meta content="width=device-width, initial-scale=1.0" name="viewport" />
-<title>CleanRoute AI — Smart Waste Management | Code Cortex</title>
-<meta name="description" content="CleanRoute AI: an AI-powered smart waste management system using computer vision, K-Means route optimization, and ML prediction to improve urban waste collection." />
+<title>CleanRoute-AI — Smart Waste Management | Code Cortex</title>
+<meta name="description" content="CleanRoute-AI: Citizens report waste with a photo. AI judges it, ranks it, sends the nearest crew, and checks the job was done." />
 <link rel="icon" href="../favicon.ico" sizes="any" />
 <link rel="icon" type="image/png" sizes="32x32" href="../favicon-32.png" />
 <link rel="apple-touch-icon" href="../apple-touch-icon.png" />
 <meta name="theme-color" content="#07060f" />
+<meta property="og:title" content="CleanRoute-AI — Smart Waste Management | Code Cortex" />
+<meta property="og:description" content="CleanRoute-AI: Citizens report waste with a photo. AI judges it, ranks it, sends the nearest crew, and checks the job was done." />
+<meta property="og:type" content="website" />
+<meta property="og:image" content="https://codecortexdigital.com/assets/home1.jpg" />
+<meta name="twitter:card" content="summary_large_image" />
 <script src="https://cdn.tailwindcss.com"></script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -26,7 +31,8 @@
         } }
     }
 </script>
-<link rel="stylesheet" href="../css/style.css?v=20261128" />
+<link rel="canonical" href="https://codecortexdigital.com/projects/cleanroute-ai.html" />
+<link rel="stylesheet" href="../css/style.css?v=20261214" />
 </head>
 <body class="font-sans text-ink bg-bg min-h-screen flex flex-col overflow-x-hidden">
 <a href="#main" class="sr-only focus:not-sr-only focus:fixed focus:top-3 focus:left-3 focus:z-[100] focus:bg-brand focus:text-black focus:px-4 focus:py-2 focus:rounded-full font-bold">Skip to content</a>
@@ -34,16 +40,14 @@
 <nav id="siteHeader" class="fixed top-0 w-full z-50 bg-tech-navy/80 backdrop-blur-md border-b border-white/10 transition-shadow duration-300">
     <div class="flex justify-between items-center h-20 px-margin-page max-w-container-max mx-auto">
         <a href="../index.html" class="flex items-center gap-2 font-extrabold text-xl tracking-tight text-ink">
-            <img src="../assets/logo.jpeg" alt="Code Cortex" class="w-11 h-11 rounded-full object-cover bg-tech-charcoal ring-2 ring-brand/30 shadow-sm" />
+            <img src="../assets/logo.jpeg" alt="Code Cortex" class="w-11 h-11 rounded-full object-cover bg-tech-charcoal ring-2 ring-brand/40 shadow-sm" />
             Code<span class="text-brand">Cortex</span>
         </a>
         <div class="hidden lg:flex items-center gap-6">
             <a href="../index.html" class="nav-link">Home</a>
-            <a href="../projects.html" class="nav-link active">Projects</a>
-            <a href="../solutions.html" class="nav-link">Solutions</a>
-            <a href="../platform.html" class="nav-link">Platform</a>
+            <a href="../projects.html" class="nav-link active">Products</a>
+            <a href="../ai.html" class="nav-link">AI</a>
             <a href="../about.html" class="nav-link">About</a>
-            <a href="../insights.html" class="nav-link">Insights</a>
         </div>
         <div class="hidden lg:flex items-center gap-3">
             <a href="../contact.html" class="btn-primary font-semibold px-6 py-3 rounded-full">Contact Us</a>
@@ -51,207 +55,60 @@
         <button class="lg:hidden text-ink" id="menuBtn" aria-label="Menu"><span class="material-symbols-outlined text-xl">menu</span></button>
     </div>
     <div id="mobileMenu" class="hidden lg:hidden bg-tech-charcoal border-b border-white/10 px-margin-page py-4 flex flex-col gap-3">
-        <a href="../index.html" class="nav-link">Home</a>
-        <a href="../projects.html" class="nav-link">Projects</a>
-        <a href="../solutions.html" class="nav-link">Solutions</a>
-        <a href="../platform.html" class="nav-link">Platform</a>
-        <a href="../about.html" class="nav-link">About</a>
-        <a href="../insights.html" class="nav-link">Insights</a>
+            <a href="../index.html" class="nav-link">Home</a>
+            <a href="../projects.html" class="nav-link active">Products</a>
+            <a href="../ai.html" class="nav-link">AI</a>
+            <a href="../about.html" class="nav-link">About</a>
         <a href="../contact.html" class="btn-primary font-semibold px-6 py-3 rounded-full text-center">Contact Us</a>
     </div>
 </nav>
 
 <main id="main" class="flex-grow pt-14">
 
-<!-- Hero -->
 <section class="project-hero relative overflow-hidden px-margin-page">
     <canvas class="neuro" aria-hidden="true"></canvas>
-    <div class="absolute inset-0 -z-10" style="background:radial-gradient(1000px 460px at 80% -10%, rgba(139,123,255,.12), transparent 60%), radial-gradient(700px 380px at 0% 100%, rgba(255,111,174,.08), transparent 60%);"></div>
     <span class="material-symbols-outlined hero-glyph" aria-hidden="true">recycling</span>
     <div class="relative max-w-container-max mx-auto py-14">
-        <a href="../projects.html" class="crumb mb-6"><span class="material-symbols-outlined text-sm">arrow_back</span> All Projects</a>
-        <span class="eyebrow">Flagship · Smart City</span>
-        <h1 class="font-extrabold text-gradient mt-4" style="font-size:clamp(2.2rem,4vw,3rem);letter-spacing:-.03em;">CleanRoute AI</h1>
-        <p class="text-lg text-muted mt-3 font-semibold">AI-Powered Smart Waste Management System</p>
-        <p class="lede text-lg text-muted mt-6 max-w-3xl leading-relaxed">An intelligent waste management platform that detects waste conditions, prioritizes complaints, optimizes crew routes, verifies cleanup, and provides operational analytics &mdash; powered by computer vision, machine learning, and route optimization.</p>
-    </div>
-</section>
-<!-- Portfolio 2026 overview -->
-<section class="px-margin-page max-w-container-max mx-auto pt-8">
-    <p class="text-lg text-muted max-w-3xl leading-relaxed">Citizens report waste with a photo. AI judges it, ranks it, sends the nearest crew, and checks the job was done.</p>
-    <div class="grid grid-cols-2 lg:grid-cols-4 gap-4 mt-8">
-            <div class="tech-card p-5 fade-up"><div class="text-2xl font-extrabold text-ink">Photo</div><div class="text-sm text-muted mt-1">to priority in seconds</div></div>
-            <div class="tech-card p-5 fade-up"><div class="text-2xl font-extrabold text-ink">Road-based</div><div class="text-sm text-muted mt-1">route optimisation</div></div>
-            <div class="tech-card p-5 fade-up"><div class="text-2xl font-extrabold text-ink">Verified</div><div class="text-sm text-muted mt-1">cleanup with photo + GPS</div></div>
-            <div class="tech-card p-5 fade-up"><div class="text-2xl font-extrabold text-ink">Learns</div><div class="text-sm text-muted mt-1">from every admin correction</div></div>
-            </div>
-</section>
-<section class="px-margin-page max-w-container-max mx-auto py-10">
-    <div class="feature-grid grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
-        <div class="tech-card p-6 fade-up service-card"><span class="material-symbols-outlined text-brand text-4xl mb-4" style="font-variation-settings:'FILL' 1;">photo_camera</span><h3 class="text-base font-bold text-ink mb-3">Report &amp; Prioritise</h3><ul class="text-sm text-muted leading-relaxed space-y-2 list-disc pl-4"><li>Photo report with location</li><li>Fill level and waste-type detection</li><li>Priority raised near schools, hospitals, mosques, repeat reports, rain</li><li>Blur, duplicate-photo and wrong-location checks</li></ul></div>
-        <div class="tech-card p-6 fade-up service-card"><span class="material-symbols-outlined text-brand text-4xl mb-4" style="font-variation-settings:'FILL' 1;">alt_route</span><h3 class="text-base font-bold text-ink mb-3">Dispatch &amp; Optimise</h3><ul class="text-sm text-muted leading-relaxed space-y-2 list-disc pl-4"><li>Smart dispatch into the nearest crew route</li><li>Google OR-Tools with real road distances</li><li>Crew live location and daily capacity</li><li>Automatic escalation of overdue jobs</li></ul></div>
-        <div class="tech-card p-6 fade-up service-card"><span class="material-symbols-outlined text-brand text-4xl mb-4" style="font-variation-settings:'FILL' 1;">task_alt</span><h3 class="text-base font-bold text-ink mb-3">Verify &amp; Improve</h3><ul class="text-sm text-muted leading-relaxed space-y-2 list-disc pl-4"><li>After-photo and GPS to close a job</li><li>Auto-approval or admin review queue</li><li>Forecasts, hotspots and spike alerts</li><li>SLA, crew and AI reports with CSV export</li></ul></div>
+        <a href="../projects.html" class="crumb mb-6"><span class="material-symbols-outlined text-sm">arrow_back</span> All Products</a>
+        <span class="eyebrow">Smart City &amp; Utilities</span>
+        <h1 class="font-extrabold text-gradient mt-4" style="font-size:clamp(2.2rem,4vw,3rem);letter-spacing:-.03em;">CleanRoute-AI</h1>
+        <p class="text-lg text-ink mt-3 font-semibold">Smart Waste Management</p>
+        <p class="lede text-lg text-muted mt-5 max-w-3xl leading-relaxed">Citizens report waste with a photo. AI judges it, ranks it, sends the nearest crew, and checks the job was done.</p>
     </div>
 </section>
 
+<section class="px-margin-page max-w-container-max mx-auto pt-4">
+    <div class="grid grid-cols-2 lg:grid-cols-4 gap-4"><div class="tech-card p-5 fade-up"><div class="text-2xl font-extrabold text-ink">Photo</div><div class="text-sm text-muted mt-1">to priority in seconds</div></div><div class="tech-card p-5 fade-up"><div class="text-2xl font-extrabold text-ink">Road-based</div><div class="text-sm text-muted mt-1">route optimisation</div></div><div class="tech-card p-5 fade-up"><div class="text-2xl font-extrabold text-ink">Verified</div><div class="text-sm text-muted mt-1">cleanup with photo + GPS</div></div><div class="tech-card p-5 fade-up"><div class="text-2xl font-extrabold text-ink">Learns</div><div class="text-sm text-muted mt-1">from every admin correction</div></div></div>
+</section>
 
-<!-- AI/ML Models -->
 <section class="px-margin-page max-w-container-max mx-auto py-12">
-    <h2 class="font-extrabold text-ink sec-title" style="font-size:clamp(1.6rem,2.6vw,2rem);letter-spacing:-.02em;">AI / ML Models</h2>
-    <p class="text-muted mt-4 max-w-2xl">Six intelligent models working together across detection, prioritization, routing, forecasting, and continuous learning.</p>
-    <div class="tech-card overflow-hidden mt-8 fade-up">
-        <div class="overflow-x-auto">
-            <table class="w-full text-sm">
-                <thead>
-                    <tr class="border-b border-white/10" style="background:rgba(139,123,255,0.12);">
-                        <th class="text-left px-6 py-4 font-bold text-ink">Model</th>
-                        <th class="text-left px-6 py-4 font-bold text-ink">Purpose</th>
-                    </tr>
-                </thead>
-                <tbody>
-                    <tr class="border-b border-white/5">
-                        <td class="px-6 py-4 font-bold text-brand whitespace-nowrap">OpenCV + MobileNetV2</td>
-                        <td class="px-6 py-4 text-muted">Waste type detection, bin fill-level estimation, image embeddings</td>
-                    </tr>
-                    <tr class="border-b border-white/5">
-                        <td class="px-6 py-4 font-bold text-brand whitespace-nowrap">Decision Tree + Naive Bayes</td>
-                        <td class="px-6 py-4 text-muted">Context-aware priority (school/hospital proximity, repeat reports, weather)</td>
-                    </tr>
-                    <tr class="border-b border-white/5">
-                        <td class="px-6 py-4 font-bold text-brand whitespace-nowrap">Google OR-Tools</td>
-                        <td class="px-6 py-4 text-muted">Vehicle routing, crew capacity, priority deadlines, OSRM road distances</td>
-                    </tr>
-                    <tr class="border-b border-white/5">
-                        <td class="px-6 py-4 font-bold text-brand whitespace-nowrap">Linear / Poisson Regression</td>
-                        <td class="px-6 py-4 text-muted">Waste tonnage forecasting, area-wise complaint forecasting, holiday-aware predictions</td>
-                    </tr>
-                    <tr class="border-b border-white/5">
-                        <td class="px-6 py-4 font-bold text-brand whitespace-nowrap">Isolation Forest</td>
-                        <td class="px-6 py-4 text-muted">Illegal-dumping hotspots, complaint spikes, area-level anomalies</td>
-                    </tr>
-                    <tr>
-                        <td class="px-6 py-4 font-bold text-brand whitespace-nowrap">Continuous Learning</td>
-                        <td class="px-6 py-4 text-muted">Admin priority corrections, approved cleanup labels, citizen-confirmed waste types, weekly model retraining</td>
-                    </tr>
-                </tbody>
-            </table>
-        </div>
+    <h2 class="text-2xl font-extrabold text-ink mb-8">What It Does</h2>
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-6"><div class="tech-card p-6 fade-up"><span class="material-symbols-outlined text-brand text-3xl mb-4" style="font-variation-settings:'FILL' 1;" aria-hidden="true">photo_camera</span><h3 class="text-base font-bold text-ink mb-3">Report &amp; Prioritise</h3><ul class="text-sm text-muted leading-relaxed space-y-2 list-disc pl-4"><li>Photo report with location</li><li>Fill level and waste-type detection</li><li>Priority raised near schools, hospitals, mosques, repeat reports, rain</li><li>Blur, duplicate-photo and wrong-location checks</li></ul></div><div class="tech-card p-6 fade-up"><span class="material-symbols-outlined text-brand text-3xl mb-4" style="font-variation-settings:'FILL' 1;" aria-hidden="true">route</span><h3 class="text-base font-bold text-ink mb-3">Dispatch &amp; Optimise</h3><ul class="text-sm text-muted leading-relaxed space-y-2 list-disc pl-4"><li>Smart dispatch into the nearest crew route</li><li>Google OR-Tools with real road distances</li><li>Crew live location and daily capacity</li><li>Automatic escalation of overdue jobs</li></ul></div><div class="tech-card p-6 fade-up"><span class="material-symbols-outlined text-brand text-3xl mb-4" style="font-variation-settings:'FILL' 1;" aria-hidden="true">task_alt</span><h3 class="text-base font-bold text-ink mb-3">Verify &amp; Improve</h3><ul class="text-sm text-muted leading-relaxed space-y-2 list-disc pl-4"><li>After-photo and GPS to close a job</li><li>Auto-approval or admin review queue</li><li>Forecasts, hotspots and spike alerts</li><li>SLA, crew and AI reports with CSV export</li></ul></div></div>
+    <p class="status-note mt-8"><span class="material-symbols-outlined" aria-hidden="true">info</span><span><b>Status:</b> Deployed and built for Attock, Pakistan. Models measured on 68 labelled images (fill level about 68%, priority about 65%); tonnage forecast uses synthetic data until real data arrives.</span></p>
+    <div class="mt-8"><h3 class="text-sm font-bold uppercase tracking-widest text-muted mb-3">Built with</h3><div class="flex flex-wrap gap-2"><span class="px-3 py-1.5 rounded-full text-sm font-semibold" style="background:var(--brand-soft);color:var(--brand);">Django</span><span class="px-3 py-1.5 rounded-full text-sm font-semibold" style="background:var(--brand-soft);color:var(--brand);">Django REST Framework</span><span class="px-3 py-1.5 rounded-full text-sm font-semibold" style="background:var(--brand-soft);color:var(--brand);">React</span><span class="px-3 py-1.5 rounded-full text-sm font-semibold" style="background:var(--brand-soft);color:var(--brand);">scikit-learn</span><span class="px-3 py-1.5 rounded-full text-sm font-semibold" style="background:var(--brand-soft);color:var(--brand);">OpenCV</span><span class="px-3 py-1.5 rounded-full text-sm font-semibold" style="background:var(--brand-soft);color:var(--brand);">Google OR-Tools</span></div></div>
+</section>
+
+<section class="px-margin-page max-w-container-max mx-auto py-14">
+    <div class="cta-panel px-8 py-14 text-center fade-up">
+        <h2 class="font-extrabold text-white mb-4" style="font-size:clamp(1.7rem,2.8vw,2.2rem);letter-spacing:-.02em;">Want smarter waste collection for your city?</h2>
+        <p class="text-base text-white/70 max-w-2xl mx-auto mb-8">Tell us about your needs. We start with a short review and a fixed-scope pilot.</p>
+        <a href="../contact.html" class="btn-primary font-semibold px-8 py-4 rounded-full inline-flex items-center gap-2">Start a Conversation <span class="material-symbols-outlined">arrow_forward</span></a>
     </div>
 </section>
 
-<!-- Main Features -->
-<section class="px-margin-page max-w-container-max mx-auto py-12">
-    <h2 class="font-extrabold text-ink sec-title" style="font-size:clamp(1.6rem,2.6vw,2rem);letter-spacing:-.02em;">Main Features</h2>
-    <p class="text-muted mt-4 max-w-2xl">Detection, prioritization, routing, and forecasting &mdash; in one smart-city platform.</p>
-    <div class="feature-grid grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 mt-8">
-        <div class="tech-card p-6 fade-up service-card"><span class="material-symbols-outlined text-brand text-4xl mb-4" style="font-variation-settings:'FILL' 1;">photo_camera</span><h3 class="text-base font-bold text-ink mb-2">Image-Based Detection</h3><p class="text-sm text-muted leading-relaxed">Upload or capture waste images; AI detects waste type and estimates fill level using OpenCV + MobileNetV2.</p></div>
-        <div class="tech-card p-6 fade-up service-card"><span class="material-symbols-outlined text-brand text-4xl mb-4" style="font-variation-settings:'FILL' 1;">priority_high</span><h3 class="text-base font-bold text-ink mb-2">Priority Classification</h3><p class="text-sm text-muted leading-relaxed">ML classifies complaints as Urgent / High / Medium / Low using Decision Tree + Naive Bayes with context-aware signals.</p></div>
-        <div class="tech-card p-6 fade-up service-card"><span class="material-symbols-outlined text-brand text-4xl mb-4" style="font-variation-settings:'FILL' 1;">route</span><h3 class="text-base font-bold text-ink mb-2">Smart Route Optimization</h3><p class="text-sm text-muted leading-relaxed">Google OR-Tools groups nearby complaints into efficient routes with crew capacity, priority deadlines, and OSRM road distances.</p></div>
-        <div class="tech-card p-6 fade-up service-card"><span class="material-symbols-outlined text-brand text-4xl mb-4" style="font-variation-settings:'FILL' 1;">trending_up</span><h3 class="text-base font-bold text-ink mb-2">Waste Forecasting</h3><p class="text-sm text-muted leading-relaxed">Linear / Poisson Regression forecasts waste tonnage and area-wise complaints with holiday-aware predictions.</p></div>
-        <div class="tech-card p-6 fade-up service-card"><span class="material-symbols-outlined text-brand text-4xl mb-4" style="font-variation-settings:'FILL' 1;">warning</span><h3 class="text-base font-bold text-ink mb-2">Anomaly Detection</h3><p class="text-sm text-muted leading-relaxed">Isolation Forest surfaces illegal-dumping hotspots, complaint spikes, and area-level anomalies.</p></div>
-        <div class="tech-card p-6 fade-up service-card"><span class="material-symbols-outlined text-brand text-4xl mb-4" style="font-variation-settings:'FILL' 1;">school</span><h3 class="text-base font-bold text-ink mb-2">Cleanup Verification</h3><p class="text-sm text-muted leading-relaxed">Crew confirms cleanup with after-photo and location, closing the loop from complaint to resolution.</p></div>
-        <div class="tech-card p-6 fade-up service-card"><span class="material-symbols-outlined text-brand text-4xl mb-4" style="font-variation-settings:'FILL' 1;">dashboard</span><h3 class="text-base font-bold text-ink mb-2">Real-Time Dashboard</h3><p class="text-sm text-muted leading-relaxed">Interactive charts, live statistics, workload distribution, and AI-powered forecasting and anomaly insights.</p></div>
-        <div class="tech-card p-6 fade-up service-card"><span class="material-symbols-outlined text-brand text-4xl mb-4" style="font-variation-settings:'FILL' 1;">map</span><h3 class="text-base font-bold text-ink mb-2">Interactive Maps</h3><p class="text-sm text-muted leading-relaxed">Leaflet maps with priority-colored markers and route visualization for field operations.</p></div>
-        <div class="tech-card p-6 fade-up service-card"><span class="material-symbols-outlined text-brand text-4xl mb-4" style="font-variation-settings:'FILL' 1;">autorenew</span><h3 class="text-base font-bold text-ink mb-2">Continuous Learning</h3><p class="text-sm text-muted leading-relaxed">Admin corrections, approved labels, and citizen confirmations feed weekly model retraining.</p></div>
-    </div>
+<section class="px-margin-page max-w-container-max mx-auto pb-14">
+    <p class="text-sm font-bold text-muted mb-3">Other products</p>
+    <div class="flex flex-wrap gap-3"><a href="erp-v2.html" class="pill">CC-EMS</a> <a href="cc-ims.html" class="pill">CC-IMS</a> <a href="cc-pos.html" class="pill">CC-POS</a> <a href="safekid.html" class="pill">SafeKid</a> <a href="industrial-ai.html" class="pill">Industrial AI</a></div>
 </section>
-
-<!-- AI Pipeline -->
-<section class="bg-bg-alt px-margin-page py-12">
-    <div class="max-w-container-max mx-auto">
-        <h2 class="font-extrabold text-ink sec-title" style="font-size:clamp(1.6rem,2.6vw,2rem);letter-spacing:-.02em;">AI Pipeline — Step by Step</h2>
-        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5 mt-8">
-            <div class="tech-card p-5 fade-up"><div class="text-2xl font-extrabold mb-2" style="color:var(--brand);">1</div><p class="text-sm text-muted leading-relaxed">Citizen submits waste complaint with photo and location</p></div>
-            <div class="tech-card p-5 fade-up"><div class="text-2xl font-extrabold mb-2" style="color:var(--brand);">2</div><p class="text-sm text-muted leading-relaxed">AI detects waste type and estimates fill level</p></div>
-            <div class="tech-card p-5 fade-up"><div class="text-2xl font-extrabold mb-2" style="color:var(--brand);">3</div><p class="text-sm text-muted leading-relaxed">ML classifies complaint as Urgent / High / Medium / Low</p></div>
-            <div class="tech-card p-5 fade-up"><div class="text-2xl font-extrabold mb-2" style="color:var(--brand);">4</div><p class="text-sm text-muted leading-relaxed">System assigns complaint to the most suitable crew</p></div>
-            <div class="tech-card p-5 fade-up"><div class="text-2xl font-extrabold mb-2" style="color:var(--brand);">5</div><p class="text-sm text-muted leading-relaxed">Route engine groups nearby complaints into an efficient route</p></div>
-            <div class="tech-card p-5 fade-up"><div class="text-2xl font-extrabold mb-2" style="color:var(--brand);">6</div><p class="text-sm text-muted leading-relaxed">Crew reaches location and collects the waste</p></div>
-            <div class="tech-card p-5 fade-up"><div class="text-2xl font-extrabold mb-2" style="color:var(--brand);">7</div><p class="text-sm text-muted leading-relaxed">Cleanup is confirmed with after-photo and location</p></div>
-            <div class="tech-card p-5 fade-up"><div class="text-2xl font-extrabold mb-2" style="color:var(--brand);">8</div><p class="text-sm text-muted leading-relaxed">Dashboard tracks operations; AI provides forecasting and anomaly insights</p></div>
-        </div>
-
-        <div class="mt-10 tech-card overflow-hidden fade-up">
-            <div class="overflow-x-auto">
-                <table class="w-full text-sm">
-                    <thead>
-                        <tr class="border-b border-white/10" style="background:rgba(139,123,255,0.12);">
-                            <th class="text-left px-6 py-4 font-bold text-ink">Metric</th>
-                            <th class="text-left px-6 py-4 font-bold text-ink">Result</th>
-                        </tr>
-                    </thead>
-                    <tbody>
-                        <tr class="border-b border-white/5">
-                            <td class="px-6 py-4 font-bold text-ink">Fill Level Accuracy</td>
-                            <td class="px-6 py-4 font-bold" style="color:var(--brand);">67.6%</td>
-                        </tr>
-                        <tr class="border-b border-white/5">
-                            <td class="px-6 py-4 font-bold text-ink">Priority Accuracy</td>
-                            <td class="px-6 py-4 font-bold" style="color:var(--brand);">64.7%</td>
-                        </tr>
-                        <tr>
-                            <td class="px-6 py-4 font-bold text-ink">Waste Forecast RMSE</td>
-                            <td class="px-6 py-4 font-bold" style="color:var(--brand);">2.26 tons</td>
-                        </tr>
-                    </tbody>
-                </table>
-            </div>
-        </div>
-        <p class="text-sm text-muted mt-4"><strong class="text-ink">Status:</strong> Live project. Actively improving accuracy with more training data and model iteration.</p>
-    </div>
-</section>
-
-<!-- Tech Stack -->
-<section class="bg-bg-alt px-margin-page py-12">
-    <div class="max-w-container-max mx-auto">
-        <h2 class="font-extrabold text-ink sec-title" style="font-size:clamp(1.6rem,2.6vw,2rem);letter-spacing:-.02em;">Technology Stack</h2>
-        <div class="flex flex-wrap gap-3 mt-8">
-            <span class="chip">Django</span>
-            <span class="chip">Django REST Framework</span>
-            <span class="chip">React 19</span>
-            <span class="chip">Material-UI</span>
-            <span class="chip">Supabase</span>
-            <span class="chip">scikit-learn</span>
-            <span class="chip">OpenCV</span>
-            <span class="chip">Render + Vercel</span>
-        </div>
-    </div>
-</section>
-
-<!-- More Projects -->
-<section class="px-margin-page max-w-container-max mx-auto py-12">
-    <div class="flex flex-wrap items-end justify-between gap-4 mb-8">
-        <h2 class="font-extrabold text-ink sec-title" style="font-size:clamp(1.6rem,2.6vw,2rem);letter-spacing:-.02em;">More Projects</h2>
-        <a href="../projects.html" class="text-sm font-semibold text-brand hover:underline">Browse all &rarr;</a>
-    </div>
-    <div class="grid grid-cols-1 sm:grid-cols-3 gap-6">
-        <a href="erp-v2.html" class="tech-card lift related-card fade-up"><span class="ico"><span class="material-symbols-outlined">school</span></span><h3 class="text-base font-bold text-ink">CC-EMS</h3><span class="go">View project <span class="material-symbols-outlined text-sm">arrow_forward</span></span></a>
-        <a href="foodguard-ai.html" class="tech-card lift related-card fade-up"><span class="ico"><span class="material-symbols-outlined">nutrition</span></span><h3 class="text-base font-bold text-ink">FoodGuard-AI</h3><span class="go">View project <span class="material-symbols-outlined text-sm">arrow_forward</span></span></a>
-        <a href="gas-elects-monitor.html" class="tech-card lift related-card fade-up"><span class="ico"><span class="material-symbols-outlined">bolt</span></span><h3 class="text-base font-bold text-ink">Gas & Elects Monitor</h3><span class="go">View project <span class="material-symbols-outlined text-sm">arrow_forward</span></span></a>
-    </div>
-</section>
-
-<!-- CTA -->
-<section class="px-margin-page max-w-container-max mx-auto py-12 text-center">
-    <div class="cta-panel p-10 md:p-14 fade-up">
-        <h2 class="font-extrabold text-ink" style="font-size:clamp(1.6rem,2.6vw,2rem);letter-spacing:-.02em;">Build your AI-powered product</h2>
-        <p class="text-muted mt-4 max-w-xl mx-auto">From Django + React platforms to computer-vision and ML services, we ship intelligent systems end to end.</p>
-        <div class="flex flex-wrap gap-3 justify-center mt-7">
-            <a href="../contact.html" class="btn-primary font-semibold px-7 py-4 rounded-full">Start a Project</a>
-            <a href="../projects.html" class="btn-outline font-semibold px-7 py-4 rounded-full">Back to Projects</a>
-        </div>
-    </div>
-</section>
-
 </main>
 
 <footer class="bg-bg-alt border-t border-white/10 w-full">
     <div class="grid grid-cols-1 md:grid-cols-4 gap-6 px-margin-page py-10 max-w-container-max mx-auto">
-        <div class="md:col-span-1">
+        <div>
             <div class="flex items-center gap-2 font-extrabold text-xl text-ink mb-4">
-                <img src="../assets/logo.jpeg" alt="Code Cortex" class="w-10 h-10 rounded-full object-cover bg-tech-charcoal ring-2 ring-brand/30 shadow-sm" /> Code<span class="text-brand">Cortex</span>
+                <img src="../assets/logo.jpeg" alt="Code Cortex" class="w-10 h-10 rounded-full object-cover bg-tech-charcoal ring-2 ring-brand/40 shadow-sm" /> Code<span class="text-brand">Cortex</span>
             </div>
-            <p class="text-sm text-muted leading-relaxed max-w-xs">AI-powered software engineering for the modern world. Building tomorrow's solutions, today.</p>
+            <p class="text-sm text-muted leading-relaxed max-w-xs">AI-first software studio. Intelligent products, enterprise platforms, AI with human control.</p>
             <div class="flex gap-3 mt-5">
                 <a href="https://www.linkedin.com/in/code-cortex/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" class="w-9 h-9 rounded-full bg-tech-charcoal border border-white/10 flex items-center justify-center text-muted hover:text-brand hover:border-brand transition-colors"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14zM8.34 18.34V9.96H5.67v8.38h2.67zM7 8.78a1.55 1.55 0 1 0 0-3.1 1.55 1.55 0 0 0 0 3.1zm11.34 9.56v-4.59c0-2.45-1.31-3.59-3.06-3.59a2.64 2.64 0 0 0-2.39 1.31v-1.12H10.23v8.38h2.66v-4.43c0-1.17.22-2.3 1.67-2.3 1.43 0 1.45 1.34 1.45 2.39v4.34h2.99z"/></svg></a>
                 <a href="https://x.com/CodeCortexpk" target="_blank" rel="noopener noreferrer" aria-label="X" class="w-9 h-9 rounded-full bg-tech-charcoal border border-white/10 flex items-center justify-center text-muted hover:text-brand hover:border-brand transition-colors"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24h-6.66l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg></a>
@@ -259,31 +116,35 @@
             </div>
         </div>
         <div class="flex flex-col gap-3">
-            <span class="font-bold text-ink mb-1">Navigate</span>
+            <span class="font-bold text-ink mb-1">Pages</span>
             <a href="../index.html" class="text-sm text-muted hover:text-brand transition-colors">Home</a>
-            <a href="../projects.html" class="text-sm text-muted hover:text-brand transition-colors">Projects</a>
-            <a href="../solutions.html" class="text-sm text-muted hover:text-brand transition-colors">Solutions</a>
-            <a href="../platform.html" class="text-sm text-muted hover:text-brand transition-colors">Platform</a>
-        </div>
-        <div class="flex flex-col gap-3">
-            <span class="font-bold text-ink mb-1">Company</span>
+            <a href="../projects.html" class="text-sm text-muted hover:text-brand transition-colors">Products</a>
+            <a href="../ai.html" class="text-sm text-muted hover:text-brand transition-colors">AI</a>
             <a href="../about.html" class="text-sm text-muted hover:text-brand transition-colors">About</a>
-            <a href="../insights.html" class="text-sm text-muted hover:text-brand transition-colors">Insights</a>
             <a href="../contact.html" class="text-sm text-muted hover:text-brand transition-colors">Contact</a>
         </div>
         <div class="flex flex-col gap-3">
+            <span class="font-bold text-ink mb-1">Products</span>
+            <a href="../projects/erp-v2.html" class="text-sm text-muted hover:text-brand transition-colors">CC-EMS</a>
+            <a href="../projects/cc-ims.html" class="text-sm text-muted hover:text-brand transition-colors">CC-IMS</a>
+            <a href="../projects/cc-pos.html" class="text-sm text-muted hover:text-brand transition-colors">CC-POS</a>
+            <a href="../projects/cleanroute-ai.html" class="text-sm text-muted hover:text-brand transition-colors">CleanRoute-AI</a>
+            <a href="../projects/safekid.html" class="text-sm text-muted hover:text-brand transition-colors">SafeKid</a>
+            <a href="../projects/industrial-ai.html" class="text-sm text-muted hover:text-brand transition-colors">Industrial AI</a>
+        </div>
+        <div class="flex flex-col gap-3">
             <span class="font-bold text-ink mb-1">Contact</span>
-            <span class="text-sm text-muted">info@codecortexdigital.com</span>
+            <a href="mailto:info@codecortexdigital.com" class="text-sm text-muted hover:text-brand transition-colors">info@codecortexdigital.com</a>
             <span class="text-sm text-muted">+92 315 722 7688</span>
             <span class="text-sm text-muted">Islamabad, Pakistan</span>
         </div>
     </div>
-    <div class="border-t border-white/10 px-margin-page py-6 text-center text-sm text-muted max-w-container-max mx-auto">
-        © 2025 Code Cortex (SMC-Pvt.) Ltd. · All rights reserved · Innovating with AI
+    <div class="px-margin-page py-6 text-center text-sm text-muted max-w-container-max mx-auto border-t border-white/5">
+        © 2026 Code Cortex (SMC-Pvt.) Ltd. · SECP · FBR · PSEB registered
     </div>
 </footer>
 
-<script src="../js/main.js?v=20261128"></script>
-<script src="../js/hero.js?v=20261112" defer></script>
+<script src="../js/main.js?v=20261214"></script>
+<script src="../js/hero.js?v=20261214" defer></script>
 </body>
 </html>

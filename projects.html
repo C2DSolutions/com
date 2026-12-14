@@ -3,17 +3,22 @@
 <head>
 <meta charset="utf-8" />
 <meta content="width=device-width, initial-scale=1.0" name="viewport" />
-<title>Projects | Code Cortex</title>
-<meta name="description" content="Explore Code Cortex's AI-driven projects — CleanRoute AI, CC-EMS School ERP, CC-IMS Enterprise ERP, SafeKid, and intelligent platforms with computer vision, ML, and LLM capabilities." />
+<title>Products — Code Cortex</title>
+<meta name="description" content="CC-EMS, CC-IMS, CC-POS, CleanRoute-AI, SafeKid and Industrial AI, plus CC-ClearLens and other products in development." />
 <link rel="icon" href="favicon.ico" sizes="any" />
 <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png" />
 <link rel="apple-touch-icon" href="apple-touch-icon.png" />
 <meta name="theme-color" content="#07060f" />
+<meta property="og:title" content="Products — Code Cortex" />
+<meta property="og:description" content="CC-EMS, CC-IMS, CC-POS, CleanRoute-AI, SafeKid and Industrial AI, plus CC-ClearLens and other products in development." />
+<meta property="og:type" content="website" />
+<meta property="og:image" content="https://codecortexdigital.com/assets/home1.jpg" />
+<meta name="twitter:card" content="summary_large_image" />
 <script src="https://cdn.tailwindcss.com"></script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
-    <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
 <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet" />
 <script>
     tailwind.config = {
@@ -26,23 +31,23 @@
         } }
     }
 </script>
-<link rel="stylesheet" href="css/style.css?v=20261128" />
+<link rel="canonical" href="https://codecortexdigital.com/projects.html" />
+<link rel="stylesheet" href="css/style.css?v=20261214" />
 </head>
 <body class="font-sans text-ink bg-bg min-h-screen flex flex-col overflow-x-hidden">
+<a href="#main" class="sr-only focus:not-sr-only focus:fixed focus:top-3 focus:left-3 focus:z-[100] focus:bg-brand focus:text-black focus:px-4 focus:py-2 focus:rounded-full font-bold">Skip to content</a>
 
 <nav id="siteHeader" class="fixed top-0 w-full z-50 bg-tech-navy/80 backdrop-blur-md border-b border-white/10 transition-shadow duration-300">
     <div class="flex justify-between items-center h-20 px-margin-page max-w-container-max mx-auto">
         <a href="index.html" class="flex items-center gap-2 font-extrabold text-xl tracking-tight text-ink">
-            <img src="assets/logo.jpeg" alt="Code Cortex" class="w-11 h-11 rounded-full object-cover bg-tech-charcoal ring-2 ring-brand/30 shadow-sm" />
+            <img src="assets/logo.jpeg" alt="Code Cortex" class="w-11 h-11 rounded-full object-cover bg-tech-charcoal ring-2 ring-brand/40 shadow-sm" />
             Code<span class="text-brand">Cortex</span>
         </a>
         <div class="hidden lg:flex items-center gap-6">
             <a href="index.html" class="nav-link">Home</a>
-            <a href="projects.html" class="nav-link active">Projects</a>
-            <a href="solutions.html" class="nav-link">Solutions</a>
-            <a href="platform.html" class="nav-link">Platform</a>
+            <a href="projects.html" class="nav-link active">Products</a>
+            <a href="ai.html" class="nav-link">AI</a>
             <a href="about.html" class="nav-link">About</a>
-            <a href="insights.html" class="nav-link">Insights</a>
         </div>
         <div class="hidden lg:flex items-center gap-3">
             <a href="contact.html" class="btn-primary font-semibold px-6 py-3 rounded-full">Contact Us</a>
@@ -50,236 +55,133 @@
         <button class="lg:hidden text-ink" id="menuBtn" aria-label="Menu"><span class="material-symbols-outlined text-xl">menu</span></button>
     </div>
     <div id="mobileMenu" class="hidden lg:hidden bg-tech-charcoal border-b border-white/10 px-margin-page py-4 flex flex-col gap-3">
-        <a href="index.html" class="nav-link">Home</a>
-        <a href="projects.html" class="nav-link">Projects</a>
-        <a href="solutions.html" class="nav-link">Solutions</a>
-        <a href="platform.html" class="nav-link">Platform</a>
-        <a href="about.html" class="nav-link">About</a>
-        <a href="insights.html" class="nav-link">Insights</a>
+            <a href="index.html" class="nav-link">Home</a>
+            <a href="projects.html" class="nav-link active">Products</a>
+            <a href="ai.html" class="nav-link">AI</a>
+            <a href="about.html" class="nav-link">About</a>
         <a href="contact.html" class="btn-primary font-semibold px-6 py-3 rounded-full text-center">Contact Us</a>
     </div>
 </nav>
 
-<main class="flex-grow pt-12">
+<main id="main" class="flex-grow pt-14">
 
-<section class="px-margin-page max-w-container-max mx-auto pt-12 pb-10 text-center fade-up">
-    <span class="eyebrow justify-center">Our Portfolio</span>
-    <h1 class="font-extrabold text-ink mt-4 mb-5" style="font-size:clamp(1.7rem,2.6vw,2.1rem);letter-spacing:-.03em;">What We've Built</h1>
-    <p class="text-base text-muted max-w-3xl mx-auto">All products are live, built in-house, and owned by Code Cortex — powered by computer vision, ML, optimization, forecasting, and LLMs.</p>
+<section class="px-margin-page max-w-container-max mx-auto pt-14 pb-6">
+    <div class="sec-head fade-up">
+        <span class="eyebrow">Our Products</span>
+        <h2 class="font-extrabold text-ink mt-4">Products We Build and Run</h2>
+        <p class="text-muted mt-4">Ready-to-adapt platforms, each with AI built in and an honest status on its page.</p>
+    </div>
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+        <article class="tech-card overflow-hidden flex flex-col h-full fade-up">
+            <div class="p-6 flex flex-col flex-grow">
+                <div class="flex items-center justify-between mb-4"><span class="material-symbols-outlined text-brand text-3xl" style="font-variation-settings:'FILL' 1;" aria-hidden="true">school</span><span class="text-xs font-extrabold tracking-widest uppercase" style="color:#2fe8d0;">Education</span></div>
+                <h3 class="text-xl font-bold text-ink">CC-EMS</h3>
+                <p class="text-sm font-semibold text-muted mt-1">School Management Platform</p>
+                <p class="text-muted leading-relaxed mt-4 flex-grow">Run a whole school from one system: admissions, fees, grades, timetables, parent portal, and AI risk indicators that staff review.</p>
+                <a href="projects/erp-v2.html" class="btn-primary font-semibold px-5 py-3 rounded-full inline-flex items-center gap-2 self-start mt-6">View CC-EMS <span class="material-symbols-outlined text-sm">arrow_forward</span></a>
+            </div>
+        </article>
+        <article class="tech-card overflow-hidden flex flex-col h-full fade-up">
+            <div class="p-6 flex flex-col flex-grow">
+                <div class="flex items-center justify-between mb-4"><span class="material-symbols-outlined text-brand text-3xl" style="font-variation-settings:'FILL' 1;" aria-hidden="true">hub</span><span class="text-xs font-extrabold tracking-widest uppercase" style="color:#2fe8d0;">Enterprise &amp; Services</span></div>
+                <h3 class="text-xl font-bold text-ink">CC-IMS</h3>
+                <p class="text-sm font-semibold text-muted mt-1">Business Management System</p>
+                <p class="text-muted leading-relaxed mt-4 flex-grow">HR, payroll, projects, CRM, finance, a client-request-to-delivery flow and approvals, with a tamper-evident activity log.</p>
+                <a href="projects/cc-ims.html" class="btn-primary font-semibold px-5 py-3 rounded-full inline-flex items-center gap-2 self-start mt-6">View CC-IMS <span class="material-symbols-outlined text-sm">arrow_forward</span></a>
+            </div>
+        </article>
+        <article class="tech-card overflow-hidden flex flex-col h-full fade-up">
+            <div class="p-6 flex flex-col flex-grow">
+                <div class="flex items-center justify-between mb-4"><span class="material-symbols-outlined text-brand text-3xl" style="font-variation-settings:'FILL' 1;" aria-hidden="true">point_of_sale</span><span class="text-xs font-extrabold tracking-widest uppercase" style="color:#2fe8d0;">Retail</span></div>
+                <h3 class="text-xl font-bold text-ink">CC-POS</h3>
+                <p class="text-sm font-semibold text-muted mt-1">Point of Sale for Shops</p>
+                <p class="text-muted leading-relaxed mt-4 flex-grow">A point of sale that keeps selling offline, tracks stock and customer credit, and reports to the tax authority.</p>
+                <a href="projects/cc-pos.html" class="btn-primary font-semibold px-5 py-3 rounded-full inline-flex items-center gap-2 self-start mt-6">View CC-POS <span class="material-symbols-outlined text-sm">arrow_forward</span></a>
+            </div>
+        </article>
+        <article class="tech-card overflow-hidden flex flex-col h-full fade-up">
+            <div class="p-6 flex flex-col flex-grow">
+                <div class="flex items-center justify-between mb-4"><span class="material-symbols-outlined text-brand text-3xl" style="font-variation-settings:'FILL' 1;" aria-hidden="true">recycling</span><span class="text-xs font-extrabold tracking-widest uppercase" style="color:#2fe8d0;">Smart City &amp; Utilities</span></div>
+                <h3 class="text-xl font-bold text-ink">CleanRoute-AI</h3>
+                <p class="text-sm font-semibold text-muted mt-1">Smart Waste Management</p>
+                <p class="text-muted leading-relaxed mt-4 flex-grow">Citizen photo reports turned into prioritised jobs and optimised crew routes, with proof of cleanup.</p>
+                <a href="projects/cleanroute-ai.html" class="btn-primary font-semibold px-5 py-3 rounded-full inline-flex items-center gap-2 self-start mt-6">View CleanRoute-AI <span class="material-symbols-outlined text-sm">arrow_forward</span></a>
+            </div>
+        </article>
+        <article class="tech-card overflow-hidden flex flex-col h-full fade-up">
+            <div class="p-6 flex flex-col flex-grow">
+                <div class="flex items-center justify-between mb-4"><span class="material-symbols-outlined text-brand text-3xl" style="font-variation-settings:'FILL' 1;" aria-hidden="true">directions_bus</span><span class="text-xs font-extrabold tracking-widest uppercase" style="color:#2fe8d0;">Transport &amp; Mobility</span></div>
+                <h3 class="text-xl font-bold text-ink">SafeKid</h3>
+                <p class="text-sm font-semibold text-muted mt-1">Student Transport Safety</p>
+                <p class="text-muted leading-relaxed mt-4 flex-grow">Live van tracking, QR boarding checks and instant alerts so parents know their child is safe.</p>
+                <a href="projects/safekid.html" class="btn-primary font-semibold px-5 py-3 rounded-full inline-flex items-center gap-2 self-start mt-6">View SafeKid <span class="material-symbols-outlined text-sm">arrow_forward</span></a>
+            </div>
+        </article>
+        <article class="tech-card overflow-hidden flex flex-col h-full fade-up">
+            <div class="p-6 flex flex-col flex-grow">
+                <div class="flex items-center justify-between mb-4"><span class="material-symbols-outlined text-brand text-3xl" style="font-variation-settings:'FILL' 1;" aria-hidden="true">precision_manufacturing</span><span class="text-xs font-extrabold tracking-widest uppercase" style="color:#2fe8d0;">Manufacturing</span></div>
+                <h3 class="text-xl font-bold text-ink">Industrial AI</h3>
+                <p class="text-sm font-semibold text-muted mt-1">Detect Problems Early</p>
+                <p class="text-muted leading-relaxed mt-4 flex-grow">Catch machine problems early from vibration and temperature data, and inspect surfaces with a phone camera.</p>
+                <a href="projects/industrial-ai.html" class="btn-primary font-semibold px-5 py-3 rounded-full inline-flex items-center gap-2 self-start mt-6">View Industrial AI <span class="material-symbols-outlined text-sm">arrow_forward</span></a>
+            </div>
+        </article>
+    </div>
 </section>
 
-    <div class="px-margin-page max-w-container-max mx-auto flex flex-wrap gap-3 justify-center pb-10 no-scrollbar overflow-x-auto">
-        <span class="pill active" data-filter="all">All</span>
-        <span class="pill" data-filter="ai">AI Products</span>
-        <span class="pill" data-filter="enterprise">Enterprise</span>
-        <span class="pill" data-filter="web">Web &amp; Mobile</span>
-        <span class="pill" data-filter="vision">Computer Vision</span>
+<section id="in-development" class="px-margin-page max-w-container-max mx-auto py-14">
+    <div class="sec-head fade-up">
+        <span class="eyebrow">New &amp; In Development</span>
+        <h2 class="font-extrabold text-ink mt-4">What We Are Building Next</h2>
+        <p class="text-muted mt-4">Newer products, shown with their honest status. These are not yet sold products.</p>
     </div>
-
-<section class="px-margin-page max-w-container-max mx-auto pb-16">
-    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-
-        <div class="tech-card overflow-hidden flex flex-col h-full group fade-up" data-categories="ai vision">
-            <div class="p-6 flex flex-col flex-grow">
-                <div class="flex items-center justify-between mb-3"><span class="px-3 py-1 rounded-full text-xs font-bold" style="background:var(--brand-soft);color:var(--brand);">Flagship</span><span class="text-sm font-semibold text-muted">CleanRoute AI</span></div>
-                <h3 class="text-xl font-bold text-ink mb-2 group-hover:text-brand transition-colors">AI-Powered Smart Waste Management</h3>
-                <p class="text-muted leading-relaxed mb-5 flex-grow">An intelligent waste management platform that detects waste conditions, prioritizes complaints, optimizes crew routes, verifies cleanup, and provides operational analytics — with Computer Vision (OpenCV + MobileNetV2), priority classification (Decision Tree + Naive Bayes), route optimization (Google OR-Tools), Poisson/Linear forecasting, and Isolation Forest anomaly detection.</p>
-                <div class="flex flex-wrap gap-2 text-xs font-semibold mb-5" style="color:var(--brand);">
-                    <span class="px-2.5 py-1 rounded-full" style="background:var(--accent-soft);color:var(--accent);">Computer Vision</span>
-                    <span class="px-2.5 py-1 rounded-full" style="background:var(--accent-soft);color:var(--accent);">Route Optimization</span>
-                    <span class="px-2.5 py-1 rounded-full" style="background:var(--accent-soft);color:var(--accent);">Forecasting</span>
-                    <span class="px-2.5 py-1 rounded-full" style="background:var(--accent-soft);color:var(--accent);">Anomaly Detection</span>
-                </div>
-                <a href="projects/cleanroute-ai.html" class="btn-primary font-semibold px-5 py-3 rounded-full inline-flex items-center gap-2 self-start">View Project Details <span class="material-symbols-outlined text-sm">arrow_forward</span></a>
-            </div>
-        </div>
-
-        <div class="tech-card overflow-hidden flex flex-col h-full group fade-up" data-categories="ai enterprise">
-            <div class="p-6 flex flex-col flex-grow">
-                <div class="flex items-center justify-between mb-3"><span class="px-3 py-1 rounded-full text-xs font-bold" style="background:var(--brand-soft);color:var(--brand);">School ERP</span><span class="text-sm font-semibold text-muted">CC-EMS</span></div>
-                <h3 class="text-xl font-bold text-ink mb-2 group-hover:text-brand transition-colors">AI-Powered School ERP</h3>
-                <p class="text-muted leading-relaxed mb-5 flex-grow">A full-stack, multi-tenant school ERP with 9 AI features — AI report card comments, dropout prediction, fee default prediction, admission screening, homework helper, parent message summarizer, AI timetable generator, behaviour pattern detection, and translation across 23 languages. GDPR-ready with 45 currencies.</p>
-                <div class="flex flex-wrap gap-2 text-xs font-semibold mb-5" style="color:var(--brand);">
-                    <span class="px-2.5 py-1 rounded-full" style="background:var(--accent-soft);color:var(--accent);">9 AI Features</span>
-                    <span class="px-2.5 py-1 rounded-full" style="background:var(--accent-soft);color:var(--accent);">NLP</span>
-                    <span class="px-2.5 py-1 rounded-full" style="background:var(--accent-soft);color:var(--accent);">Prediction</span>
-                    <span class="px-2.5 py-1 rounded-full" style="background:var(--brand-soft);">Django</span>
-                    <span class="px-2.5 py-1 rounded-full" style="background:var(--brand-soft);">React</span>
-                </div>
-                <a href="projects/erp-v2.html" class="btn-primary font-semibold px-5 py-3 rounded-full inline-flex items-center gap-2 self-start">View Project Details <span class="material-symbols-outlined text-sm">arrow_forward</span></a>
-            </div>
-        </div>
-
-        <div class="tech-card overflow-hidden flex flex-col h-full group fade-up" data-categories="ai enterprise">
-            <div class="p-6 flex flex-col flex-grow">
-                <div class="flex items-center justify-between mb-3"><span class="px-3 py-1 rounded-full text-xs font-bold" style="background:var(--brand-soft);color:var(--brand);">Flagship</span><span class="text-sm font-semibold text-muted">CC-IMS</span></div>
-                <h3 class="text-xl font-bold text-ink mb-2 group-hover:text-brand transition-colors">Enterprise ERP with AI Intelligence</h3>
-                <p class="text-muted leading-relaxed mb-5 flex-grow">A production-ready enterprise platform integrating HR, CRM, Finance, Project Operations, Governance, Security, and AI-powered intelligence — with AI classification, risk scoring, forecasting, and intelligent business insights. Includes a risk-aware Unified Approval Engine and real-time notifications.</p>
-                <div class="flex flex-wrap gap-2 text-xs font-semibold mb-5" style="color:var(--brand);">
-                    <span class="px-2.5 py-1 rounded-full" style="background:var(--accent-soft);color:var(--accent);">Risk Scoring</span>
-                    <span class="px-2.5 py-1 rounded-full" style="background:var(--accent-soft);color:var(--accent);">Forecasting</span>
-                    <span class="px-2.5 py-1 rounded-full" style="background:var(--brand-soft);">NestJS</span>
-                    <span class="px-2.5 py-1 rounded-full" style="background:var(--brand-soft);">Next.js</span>
-                    <span class="px-2.5 py-1 rounded-full" style="background:var(--brand-soft);">Claude AI</span>
-                </div>
-                <a href="projects/cc-ims.html" class="btn-primary font-semibold px-5 py-3 rounded-full inline-flex items-center gap-2 self-start">View Project Details <span class="material-symbols-outlined text-sm">arrow_forward</span></a>
-            </div>
-        </div>
-
-        <div class="tech-card overflow-hidden flex flex-col h-full group fade-up" data-categories="ai web">
-            <div class="p-6 flex flex-col flex-grow">
-                <div class="flex items-center justify-between mb-3"><span class="px-3 py-1 rounded-full text-xs font-bold" style="background:var(--brand-soft);color:var(--brand);">Product</span><span class="text-sm font-semibold text-muted">SafeKid</span></div>
-                <h3 class="text-xl font-bold text-ink mb-2 group-hover:text-brand transition-colors">AI Student Transport Safety</h3>
-                <p class="text-muted leading-relaxed mb-5 flex-grow">A mobile-based student transport platform connecting drivers, assistants, and parents through QR-based pickup and drop tracking, live GPS monitoring, smart notifications, messaging, billing, and AI-powered ETA prediction — giving parents proof their child was picked up and dropped off safely.</p>
-                <div class="flex flex-wrap gap-2 text-xs font-semibold mb-5" style="color:var(--brand);">
-                    <span class="px-2.5 py-1 rounded-full" style="background:var(--accent-soft);color:var(--accent);">ETA Prediction</span>
-                    <span class="px-2.5 py-1 rounded-full" style="background:var(--accent-soft);color:var(--accent);">QR Automation</span>
-                    <span class="px-2.5 py-1 rounded-full" style="background:var(--brand-soft);">Flutter</span>
-                    <span class="px-2.5 py-1 rounded-full" style="background:var(--brand-soft);">Firebase</span>
-                </div>
-                <a href="projects/safekid.html" class="btn-primary font-semibold px-5 py-3 rounded-full inline-flex items-center gap-2 self-start">View Project Details <span class="material-symbols-outlined text-sm">arrow_forward</span></a>
-            </div>
-        </div>
-
-        <div class="tech-card overflow-hidden flex flex-col h-full group fade-up" data-categories="web">
-            <div class="p-6 flex flex-col flex-grow">
-                <div class="flex items-center justify-between mb-3"><span class="px-3 py-1 rounded-full text-xs font-bold" style="background:var(--brand-soft);color:var(--brand);">Utility</span><span class="text-sm font-semibold text-muted">Gas &amp; Elects</span></div>
-                <h3 class="text-xl font-bold text-ink mb-2 group-hover:text-brand transition-colors">Gas &amp; Elects Monitor</h3>
-                <p class="text-muted leading-relaxed mb-5 flex-grow">An offline-first Flutter utility app for tracking, monitoring, and forecasting gas &amp; electricity consumption &mdash; dual light/dark Material 3, multi-meter management, and an automatic recalculation engine.</p>
-                <div class="flex flex-wrap gap-2 text-xs font-semibold mb-5" style="color:var(--brand);">
-                    <span class="px-2.5 py-1 rounded-full" style="background:var(--brand-soft);">Flutter</span>
-                    <span class="px-2.5 py-1 rounded-full" style="background:var(--brand-soft);">SQLite</span>
-                    <span class="px-2.5 py-1 rounded-full" style="background:var(--brand-soft);">Material 3</span>
-                    <span class="px-2.5 py-1 rounded-full" style="background:var(--brand-soft);">Offline</span>
-                </div>
-                <a href="projects/gas-elects-monitor.html" class="btn-primary font-semibold px-5 py-3 rounded-full inline-flex items-center gap-2 self-start">View Project Details <span class="material-symbols-outlined text-sm">arrow_forward</span></a>
-            </div>
-        </div>
-
-        <div class="tech-card overflow-hidden flex flex-col h-full group fade-up" data-categories="web">
-            <div class="p-6 flex flex-col flex-grow">
-                <div class="flex items-center justify-between mb-3"><span class="px-3 py-1 rounded-full text-xs font-bold" style="background:var(--brand-soft);color:var(--brand);">Web App</span><span class="text-sm font-semibold text-muted">Task Manager</span></div>
-                <h3 class="text-xl font-bold text-ink mb-2 group-hover:text-brand transition-colors">Task Manager (MVP)</h3>
-                <p class="text-muted leading-relaxed mb-5 flex-grow">A modern, production-ready task manager with JWT auth, full CRUD, an interactive Kanban board, smart due dates, priority system, and a real-time dashboard &mdash; deployed on Vercel + Render.</p>
-                <div class="flex flex-wrap gap-2 text-xs font-semibold mb-5" style="color:var(--brand);">
-                    <span class="px-2.5 py-1 rounded-full" style="background:var(--brand-soft);">React</span>
-                    <span class="px-2.5 py-1 rounded-full" style="background:var(--brand-soft);">Node.js</span>
-                    <span class="px-2.5 py-1 rounded-full" style="background:var(--brand-soft);">Express</span>
-                    <span class="px-2.5 py-1 rounded-full" style="background:var(--brand-soft);">MongoDB</span>
-                </div>
-                <a href="projects/task-manager.html" class="btn-primary font-semibold px-5 py-3 rounded-full inline-flex items-center gap-2 self-start">View Project Details <span class="material-symbols-outlined text-sm">arrow_forward</span></a>
-            </div>
-        </div>
-
-        <div class="tech-card overflow-hidden flex flex-col h-full group fade-up" data-categories="ai">
-            <div class="p-6 flex flex-col flex-grow">
-                <div class="flex items-center justify-between mb-3"><span class="px-3 py-1 rounded-full text-xs font-bold" style="background:var(--brand-soft);color:var(--brand);">Healthcare</span><span class="text-sm font-semibold text-muted">SmartMed-AI</span></div>
-                <h3 class="text-xl font-bold text-ink mb-2 group-hover:text-brand transition-colors">Doctor Matching &amp; Telehealth</h3>
-                <p class="text-muted leading-relaxed mb-5 flex-grow">An AI-assisted doctor-patient matching platform that maps symptoms to the right specialist, with booking, chat, and an offline AI chatbot that emails doctors automatically.</p>
-                <div class="flex flex-wrap gap-2 text-xs font-semibold mb-5" style="color:var(--brand);">
-                    <span class="px-2.5 py-1 rounded-full" style="background:var(--brand-soft);">Node.js</span>
-                    <span class="px-2.5 py-1 rounded-full" style="background:var(--brand-soft);">Express</span>
-                    <span class="px-2.5 py-1 rounded-full" style="background:var(--brand-soft);">Firebase</span>
-                    <span class="px-2.5 py-1 rounded-full" style="background:var(--brand-soft);">Vanilla JS</span>
-                </div>
-                <a href="projects/smartmed-ai.html" class="btn-primary font-semibold px-5 py-3 rounded-full inline-flex items-center gap-2 self-start">View Project Details <span class="material-symbols-outlined text-sm">arrow_forward</span></a>
-            </div>
-        </div>
-
-        <div class="tech-card overflow-hidden flex flex-col h-full group fade-up" data-categories="ai">
-            <div class="p-6 flex flex-col flex-grow">
-                <div class="flex items-center justify-between mb-3"><span class="px-3 py-1 rounded-full text-xs font-bold" style="background:var(--brand-soft);color:var(--brand);">Career AI</span><span class="text-sm font-semibold text-muted">CareerMind.AI</span></div>
-                <h3 class="text-xl font-bold text-ink mb-2 group-hover:text-brand transition-colors">AI Career Coaching Platform</h3>
-                <p class="text-muted leading-relaxed mb-5 flex-grow">A full-stack AI career coach &mdash; React + FastAPI + PostgreSQL with Gemini (Groq fallback) powering skill-gap analysis, roadmaps, resume ATS scoring, mock interviews, and a job-application Kanban.</p>
-                <div class="flex flex-wrap gap-2 text-xs font-semibold mb-5" style="color:var(--brand);">
-                    <span class="px-2.5 py-1 rounded-full" style="background:var(--brand-soft);">React</span>
-                    <span class="px-2.5 py-1 rounded-full" style="background:var(--brand-soft);">FastAPI</span>
-                    <span class="px-2.5 py-1 rounded-full" style="background:var(--brand-soft);">PostgreSQL</span>
-                    <span class="px-2.5 py-1 rounded-full" style="background:var(--brand-soft);">Gemini</span>
-                </div>
-                <a href="projects/careermind-ai.html" class="btn-primary font-semibold px-5 py-3 rounded-full inline-flex items-center gap-2 self-start">View Project Details <span class="material-symbols-outlined text-sm">arrow_forward</span></a>
-            </div>
-        </div>
-
-        <div class="tech-card overflow-hidden flex flex-col h-full group fade-up" data-categories="ai">
-            <div class="p-6 flex flex-col flex-grow">
-                <div class="flex items-center justify-between mb-3"><span class="px-3 py-1 rounded-full text-xs font-bold" style="background:var(--brand-soft);color:var(--brand);">Research AI</span><span class="text-sm font-semibold text-muted">ScholarFlow</span></div>
-                <h3 class="text-xl font-bold text-ink mb-2 group-hover:text-brand transition-colors">AI Research Paper Analysis Agent</h3>
-                <p class="text-muted leading-relaxed mb-5 flex-grow">A full-stack research agent to upload, fetch, summarize, and chat with papers &mdash; then organize libraries, generate literature reviews, and assess rigor &amp; bias.</p>
-                <div class="flex flex-wrap gap-2 text-xs font-semibold mb-5" style="color:var(--brand);">
-                    <span class="px-2.5 py-1 rounded-full" style="background:var(--brand-soft);">React</span>
-                    <span class="px-2.5 py-1 rounded-full" style="background:var(--brand-soft);">FastAPI</span>
-                    <span class="px-2.5 py-1 rounded-full" style="background:var(--brand-soft);">PostgreSQL</span>
-                    <span class="px-2.5 py-1 rounded-full" style="background:var(--brand-soft);">Gemini</span>
-                </div>
-                <a href="projects/scholarflow.html" class="btn-primary font-semibold px-5 py-3 rounded-full inline-flex items-center gap-2 self-start">View Project Details <span class="material-symbols-outlined text-sm">arrow_forward</span></a>
-            </div>
-        </div>
-
-        <div class="tech-card overflow-hidden flex flex-col h-full group fade-up" data-categories="ai">
-            <div class="p-6 flex flex-col flex-grow">
-                <div class="flex items-center justify-between mb-3"><span class="px-3 py-1 rounded-full text-xs font-bold" style="background:var(--brand-soft);color:var(--brand);">AI / ML</span><span class="text-sm font-semibold text-muted">Plant Watering</span></div>
-                <h3 class="text-xl font-bold text-ink mb-2 group-hover:text-brand transition-colors">AI Plant Health &amp; Watering System</h3>
-                <p class="text-muted leading-relaxed mb-5 flex-grow">An AI-powered plant health monitor that predicts plant state from sensor data and combines ML with a rule-based engine to recommend watering actions. Built in Streamlit during an AI/ML fellowship.</p>
-                <div class="flex flex-wrap gap-2 text-xs font-semibold mb-5" style="color:var(--brand);">
-                    <span class="px-2.5 py-1 rounded-full" style="background:var(--brand-soft);">Streamlit</span>
-                    <span class="px-2.5 py-1 rounded-full" style="background:var(--brand-soft);">Python</span>
-                    <span class="px-2.5 py-1 rounded-full" style="background:var(--brand-soft);">XGBoost</span>
-                    <span class="px-2.5 py-1 rounded-full" style="background:var(--brand-soft);">scikit-learn</span>
-                </div>
-                <a href="projects/plant-watering-system.html" class="btn-primary font-semibold px-5 py-3 rounded-full inline-flex items-center gap-2 self-start">View Project Details <span class="material-symbols-outlined text-sm">arrow_forward</span></a>
-            </div>
-        </div>
-
-        <div class="tech-card overflow-hidden flex flex-col h-full group fade-up" data-categories="ai vision">
-            <div class="p-6 flex flex-col flex-grow">
-                <div class="flex items-center justify-between mb-3"><span class="px-3 py-1 rounded-full text-xs font-bold" style="background:var(--brand-soft);color:var(--brand);">Food Safety</span><span class="text-sm font-semibold text-muted">FoodGuard-AI</span></div>
-                <h3 class="text-xl font-bold text-ink mb-2 group-hover:text-brand transition-colors">AI Food Freshness &amp; Safety Detection</h3>
-                <p class="text-muted leading-relaxed mb-5 flex-grow">An AI-powered food freshness and safety detector that analyzes food images to classify freshness (Fresh / Moderate Risk / Spoiled) and advise whether to eat or discard &mdash; built with React, FastAPI, and Google Gemini.</p>
-                <div class="flex flex-wrap gap-2 text-xs font-semibold mb-5" style="color:var(--brand);">
-                    <span class="px-2.5 py-1 rounded-full" style="background:var(--brand-soft);">React</span>
-                    <span class="px-2.5 py-1 rounded-full" style="background:var(--brand-soft);">FastAPI</span>
-                    <span class="px-2.5 py-1 rounded-full" style="background:var(--brand-soft);">Gemini</span>
-                    <span class="px-2.5 py-1 rounded-full" style="background:var(--brand-soft);">Computer Vision</span>
-                </div>
-                <a href="projects/foodguard-ai.html" class="btn-primary font-semibold px-5 py-3 rounded-full inline-flex items-center gap-2 self-start">View Project Details <span class="material-symbols-outlined text-sm">arrow_forward</span></a>
-            </div>
-        </div>
-
-        <div class="tech-card overflow-hidden flex flex-col h-full group fade-up" data-categories="ai enterprise">
-            <div class="p-6 flex flex-col flex-grow">
-                <div class="flex items-center justify-between mb-3"><span class="px-3 py-1 rounded-full text-xs font-bold" style="background:var(--brand-soft);color:var(--brand);">Retail</span><span class="text-sm font-semibold text-muted">CC-POS</span></div>
-                <h3 class="text-xl font-bold text-ink mb-2 group-hover:text-brand transition-colors">Point of Sale for Shops</h3>
-                <p class="text-muted leading-relaxed mb-5 flex-grow">Built for Pakistani retailers: it keeps selling when the internet or power goes out, tracks stock and customer credit (khata), and reports invoices to FBR. English and Urdu, with the phone doubling as a barcode scanner, demand forecasting, price watch and expiry rescue.</p>
-                <div class="flex flex-wrap gap-2 text-xs font-semibold mb-5" style="color:var(--brand);">
-                    <span class="px-2.5 py-1 rounded-full" style="background:var(--brand-soft);">Offline-first</span>
-                    <span class="px-2.5 py-1 rounded-full" style="background:var(--brand-soft);">FBR Invoice QR</span>
-                    <span class="px-2.5 py-1 rounded-full" style="background:var(--brand-soft);">English + Urdu</span>
-                    <span class="px-2.5 py-1 rounded-full" style="background:var(--brand-soft);">Forecasting</span>
-                </div>
-                <a href="projects/cc-pos.html" class="btn-primary font-semibold px-5 py-3 rounded-full inline-flex items-center gap-2 self-start">View Project Details <span class="material-symbols-outlined text-sm">arrow_forward</span></a>
-            </div>
-        </div>
-
-        <div class="tech-card overflow-hidden flex flex-col h-full group fade-up" data-categories="ai vision">
-            <div class="p-6 flex flex-col flex-grow">
-                <div class="flex items-center justify-between mb-3"><span class="px-3 py-1 rounded-full text-xs font-bold" style="background:var(--brand-soft);color:var(--brand);">Manufacturing</span><span class="text-sm font-semibold text-muted">Industrial AI</span></div>
-                <h3 class="text-xl font-bold text-ink mb-2 group-hover:text-brand transition-colors">Detect Problems Early</h3>
-                <p class="text-muted leading-relaxed mb-5 flex-grow">Machine-health monitoring from vibration and temperature data, plus phone-camera surface defect inspection covering six steel defect types. REST API and live dashboard included; validated on public benchmark data, with a short pilot on your own plant data as the next step.</p>
-                <div class="flex flex-wrap gap-2 text-xs font-semibold mb-5" style="color:var(--brand);">
-                    <span class="px-2.5 py-1 rounded-full" style="background:var(--brand-soft);">Anomaly Detection</span>
-                    <span class="px-2.5 py-1 rounded-full" style="background:var(--brand-soft);">Defect Detection</span>
-                    <span class="px-2.5 py-1 rounded-full" style="background:var(--brand-soft);">Computer Vision</span>
-                    <span class="px-2.5 py-1 rounded-full" style="background:var(--brand-soft);">REST API</span>
-                </div>
-                <a href="projects/industrial-ai.html" class="btn-primary font-semibold px-5 py-3 rounded-full inline-flex items-center gap-2 self-start">View Project Details <span class="material-symbols-outlined text-sm">arrow_forward</span></a>
-            </div>
-        </div>
-
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+        <article class="tech-card p-6 fade-up flex flex-col">
+            <div class="flex items-center justify-between mb-4"><span class="material-symbols-outlined text-brand text-3xl" style="font-variation-settings:'FILL' 1;" aria-hidden="true">local_shipping</span><span class="text-xs font-extrabold tracking-widest uppercase" style="color:#2fe8d0;">Trade &amp; Customs</span></div>
+            <h3 class="text-lg font-bold text-ink">CC-ClearLens</h3>
+            <p class="text-sm text-muted leading-relaxed mt-3 flex-grow">Reads import shipment documents, cross-checks them, suggests tariff codes for a licensed person to confirm, and estimates duties from versioned rate tables. Does not file with Customs.</p>
+            <p class="status-note mt-5"><span class="material-symbols-outlined" aria-hidden="true">pending</span>Specification done, backend and web skeleton built; customer interviews next.</p>
+        </article>
+        <article class="tech-card p-6 fade-up flex flex-col">
+            <div class="flex items-center justify-between mb-4"><span class="material-symbols-outlined text-brand text-3xl" style="font-variation-settings:'FILL' 1;" aria-hidden="true">quiz</span><span class="text-xs font-extrabold tracking-widest uppercase" style="color:#2fe8d0;">Education</span></div>
+            <h3 class="text-lg font-bold text-ink">FPSC MCQ App</h3>
+            <p class="text-sm text-muted leading-relaxed mt-3 flex-grow">Student exam-prep app with chapter quizzes that show the right option and a reason for every choice. Chapters, books and subscription via app stores, plus an admin website.</p>
+            <p class="status-note mt-5"><span class="material-symbols-outlined" aria-hidden="true">pending</span>API, admin site and Android app built and tested; store accounts needed to go live.</p>
+        </article>
+        <article class="tech-card p-6 fade-up flex flex-col">
+            <div class="flex items-center justify-between mb-4"><span class="material-symbols-outlined text-brand text-3xl" style="font-variation-settings:'FILL' 1;" aria-hidden="true">event_note</span><span class="text-xs font-extrabold tracking-widest uppercase" style="color:#2fe8d0;">Personal</span></div>
+            <h3 class="text-lg font-bold text-ink">CC LifeSync</h3>
+            <p class="text-sm text-muted leading-relaxed mt-3 flex-grow">Offline phone app for bills, fees, appointments, reminders, loans, document expiry and memories. English and Urdu, app lock, backup and restore.</p>
+            <p class="status-note mt-5"><span class="material-symbols-outlined" aria-hidden="true">pending</span>Feature-complete for now; 202 automated tests; owner testing on a real phone.</p>
+        </article>
+        <article class="tech-card p-6 fade-up flex flex-col">
+            <div class="flex items-center justify-between mb-4"><span class="material-symbols-outlined text-brand text-3xl" style="font-variation-settings:'FILL' 1;" aria-hidden="true">videocam</span><span class="text-xs font-extrabold tracking-widest uppercase" style="color:#2fe8d0;">Workplace</span></div>
+            <h3 class="text-lg font-bold text-ink">Camera Presence Tracking</h3>
+            <p class="text-sm text-muted leading-relaxed mt-3 flex-grow">People detection and entry/exit line-crossing from cameras, with six extra vision modules (PPE, parking, livestock and more).</p>
+            <p class="status-note mt-5"><span class="material-symbols-outlined" aria-hidden="true">pending</span>Early build. Accuracy not yet measured; face identity needs consent and legal review first.</p>
+        </article>
     </div>
+    <p class="text-sm text-muted mt-6">Status as of December 2026.</p>
+</section>
 
-    <div class="mt-16 flex justify-center fade-up">
-        <a href="contact.html" class="btn-primary font-semibold px-8 py-4 rounded-full inline-flex items-center gap-2">Discuss Your Project <span class="material-symbols-outlined">arrow_forward</span></a>
+<section class="px-margin-page max-w-container-max mx-auto pb-6">
+    <h2 class="text-lg font-bold text-ink mb-4">Earlier builds</h2>
+    <div class="earlier-list">
+        <a href="projects/foodguard-ai.html" class="earlier-item fade-up"><b>FoodGuard-AI</b><span>Food freshness from photos</span><span class="material-symbols-outlined" aria-hidden="true">arrow_forward</span></a>
+        <a href="projects/smartmed-ai.html" class="earlier-item fade-up"><b>SmartMed-AI</b><span>Doctor matching and telehealth</span><span class="material-symbols-outlined" aria-hidden="true">arrow_forward</span></a>
+        <a href="projects/careermind-ai.html" class="earlier-item fade-up"><b>CareerMind.AI</b><span>AI career coaching</span><span class="material-symbols-outlined" aria-hidden="true">arrow_forward</span></a>
+        <a href="projects/scholarflow.html" class="earlier-item fade-up"><b>ScholarFlow</b><span>Research paper analysis agent</span><span class="material-symbols-outlined" aria-hidden="true">arrow_forward</span></a>
+        <a href="projects/plant-watering-system.html" class="earlier-item fade-up"><b>Plant Watering System</b><span>Plant health from sensor data</span><span class="material-symbols-outlined" aria-hidden="true">arrow_forward</span></a>
+        <a href="projects/gas-elects-monitor.html" class="earlier-item fade-up"><b>Gas &amp; Elects Monitor</b><span>Utility usage tracking app</span><span class="material-symbols-outlined" aria-hidden="true">arrow_forward</span></a>
+        <a href="projects/task-manager.html" class="earlier-item fade-up"><b>Task Manager</b><span>Kanban task manager</span><span class="material-symbols-outlined" aria-hidden="true">arrow_forward</span></a>
+    </div>
+</section>
+
+<section class="px-margin-page max-w-container-max mx-auto py-14">
+    <div class="cta-panel px-8 py-14 text-center fade-up">
+        <h2 class="font-extrabold text-white mb-4" style="font-size:clamp(1.7rem,2.8vw,2.2rem);letter-spacing:-.02em;">Have a Problem That Fits?</h2>
+        <p class="text-base text-white/70 max-w-2xl mx-auto mb-8">Every product can be adapted to your business. We start with a short pilot on your own data.</p>
+        <a href="contact.html" class="btn-primary font-semibold px-8 py-4 rounded-full inline-flex items-center gap-2">Start a Conversation <span class="material-symbols-outlined">arrow_forward</span></a>
     </div>
 </section>
 
@@ -287,11 +189,11 @@
 
 <footer class="bg-bg-alt border-t border-white/10 w-full">
     <div class="grid grid-cols-1 md:grid-cols-4 gap-6 px-margin-page py-10 max-w-container-max mx-auto">
-        <div class="md:col-span-1">
+        <div>
             <div class="flex items-center gap-2 font-extrabold text-xl text-ink mb-4">
-                <img src="assets/logo.jpeg" alt="Code Cortex" class="w-10 h-10 rounded-full object-cover bg-tech-charcoal ring-2 ring-brand/30 shadow-sm" /> Code<span class="text-brand">Cortex</span>
+                <img src="assets/logo.jpeg" alt="Code Cortex" class="w-10 h-10 rounded-full object-cover bg-tech-charcoal ring-2 ring-brand/40 shadow-sm" /> Code<span class="text-brand">Cortex</span>
             </div>
-            <p class="text-sm text-muted leading-relaxed max-w-xs">AI-powered software engineering for the modern world. Building tomorrow's solutions, today.</p>
+            <p class="text-sm text-muted leading-relaxed max-w-xs">AI-first software studio. Intelligent products, enterprise platforms, AI with human control.</p>
             <div class="flex gap-3 mt-5">
                 <a href="https://www.linkedin.com/in/code-cortex/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" class="w-9 h-9 rounded-full bg-tech-charcoal border border-white/10 flex items-center justify-center text-muted hover:text-brand hover:border-brand transition-colors"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14zM8.34 18.34V9.96H5.67v8.38h2.67zM7 8.78a1.55 1.55 0 1 0 0-3.1 1.55 1.55 0 0 0 0 3.1zm11.34 9.56v-4.59c0-2.45-1.31-3.59-3.06-3.59a2.64 2.64 0 0 0-2.39 1.31v-1.12H10.23v8.38h2.66v-4.43c0-1.17.22-2.3 1.67-2.3 1.43 0 1.45 1.34 1.45 2.39v4.34h2.99z"/></svg></a>
                 <a href="https://x.com/CodeCortexpk" target="_blank" rel="noopener noreferrer" aria-label="X" class="w-9 h-9 rounded-full bg-tech-charcoal border border-white/10 flex items-center justify-center text-muted hover:text-brand hover:border-brand transition-colors"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24h-6.66l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg></a>
@@ -299,30 +201,34 @@
             </div>
         </div>
         <div class="flex flex-col gap-3">
-            <span class="font-bold text-ink mb-1">Navigate</span>
+            <span class="font-bold text-ink mb-1">Pages</span>
             <a href="index.html" class="text-sm text-muted hover:text-brand transition-colors">Home</a>
-            <a href="projects.html" class="text-sm text-muted hover:text-brand transition-colors">Projects</a>
-            <a href="solutions.html" class="text-sm text-muted hover:text-brand transition-colors">Solutions</a>
-            <a href="platform.html" class="text-sm text-muted hover:text-brand transition-colors">Platform</a>
-        </div>
-        <div class="flex flex-col gap-3">
-            <span class="font-bold text-ink mb-1">Company</span>
+            <a href="projects.html" class="text-sm text-muted hover:text-brand transition-colors">Products</a>
+            <a href="ai.html" class="text-sm text-muted hover:text-brand transition-colors">AI</a>
             <a href="about.html" class="text-sm text-muted hover:text-brand transition-colors">About</a>
-            <a href="insights.html" class="text-sm text-muted hover:text-brand transition-colors">Insights</a>
             <a href="contact.html" class="text-sm text-muted hover:text-brand transition-colors">Contact</a>
         </div>
         <div class="flex flex-col gap-3">
+            <span class="font-bold text-ink mb-1">Products</span>
+            <a href="projects/erp-v2.html" class="text-sm text-muted hover:text-brand transition-colors">CC-EMS</a>
+            <a href="projects/cc-ims.html" class="text-sm text-muted hover:text-brand transition-colors">CC-IMS</a>
+            <a href="projects/cc-pos.html" class="text-sm text-muted hover:text-brand transition-colors">CC-POS</a>
+            <a href="projects/cleanroute-ai.html" class="text-sm text-muted hover:text-brand transition-colors">CleanRoute-AI</a>
+            <a href="projects/safekid.html" class="text-sm text-muted hover:text-brand transition-colors">SafeKid</a>
+            <a href="projects/industrial-ai.html" class="text-sm text-muted hover:text-brand transition-colors">Industrial AI</a>
+        </div>
+        <div class="flex flex-col gap-3">
             <span class="font-bold text-ink mb-1">Contact</span>
-            <span class="text-sm text-muted">info@codecortexdigital.com</span>
+            <a href="mailto:info@codecortexdigital.com" class="text-sm text-muted hover:text-brand transition-colors">info@codecortexdigital.com</a>
             <span class="text-sm text-muted">+92 315 722 7688</span>
             <span class="text-sm text-muted">Islamabad, Pakistan</span>
         </div>
     </div>
-    <div class="border-t border-white/10 px-margin-page py-6 text-center text-sm text-muted max-w-container-max mx-auto">
-        &copy; 2026 Code Cortex (SMC-Pvt.) Ltd. &middot; All rights reserved &middot; Innovating with AI
+    <div class="px-margin-page py-6 text-center text-sm text-muted max-w-container-max mx-auto border-t border-white/5">
+        © 2026 Code Cortex (SMC-Pvt.) Ltd. · SECP · FBR · PSEB registered
     </div>
 </footer>
 
-<script src="js/main.js?v=20261128"></script>
+<script src="js/main.js?v=20261214"></script>
 </body>
 </html>

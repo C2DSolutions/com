@@ -5,6 +5,14 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://www.codecortexdigital.com/projects.html</loc>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.codecortexdigital.com/ai.html</loc>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://www.codecortexdigital.com/about.html</loc>
     <priority>0.8</priority>
   </url>
@@ -13,23 +21,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://www.codecortexdigital.com/insights.html</loc>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://www.codecortexdigital.com/platform.html</loc>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://www.codecortexdigital.com/projects.html</loc>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://www.codecortexdigital.com/solutions.html</loc>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://www.codecortexdigital.com/projects/careermind-ai.html</loc>
+    <loc>https://www.codecortexdigital.com/projects/erp-v2.html</loc>
     <priority>0.8</priority>
   </url>
   <url>
@@ -37,23 +29,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://www.codecortexdigital.com/projects/cc-pos.html</loc>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://www.codecortexdigital.com/projects/cleanroute-ai.html</loc>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://www.codecortexdigital.com/projects/erp-v2.html</loc>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://www.codecortexdigital.com/projects/foodguard-ai.html</loc>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://www.codecortexdigital.com/projects/gas-elects-monitor.html</loc>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://www.codecortexdigital.com/projects/plant-watering-system.html</loc>
     <priority>0.8</priority>
   </url>
   <url>
@@ -61,23 +41,35 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://www.codecortexdigital.com/projects/scholarflow.html</loc>
+    <loc>https://www.codecortexdigital.com/projects/industrial-ai.html</loc>
     <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.codecortexdigital.com/projects/foodguard-ai.html</loc>
+    <priority>0.5</priority>
   </url>
   <url>
     <loc>https://www.codecortexdigital.com/projects/smartmed-ai.html</loc>
-    <priority>0.8</priority>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://www.codecortexdigital.com/projects/careermind-ai.html</loc>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://www.codecortexdigital.com/projects/scholarflow.html</loc>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://www.codecortexdigital.com/projects/plant-watering-system.html</loc>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://www.codecortexdigital.com/projects/gas-elects-monitor.html</loc>
+    <priority>0.5</priority>
   </url>
   <url>
     <loc>https://www.codecortexdigital.com/projects/task-manager.html</loc>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://www.codecortexdigital.com/projects/cc-pos.html</loc>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://www.codecortexdigital.com/projects/industrial-ai.html</loc>
-    <priority>0.8</priority>
+    <priority>0.5</priority>
   </url>
 </urlset>
