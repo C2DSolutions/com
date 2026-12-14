@@ -8,7 +8,7 @@
 <link rel="icon" href="favicon.ico" sizes="any" />
 <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png" />
 <link rel="apple-touch-icon" href="apple-touch-icon.png" />
-<meta name="theme-color" content="#07060f" />
+<meta name="theme-color" content="#ffffff" />
 <meta property="og:title" content="Code Cortex — AI-First Software Studio" />
 <meta property="og:description" content="Code Cortex is an AI-first software studio in Pakistan: ready-to-adapt products for education, enterprise, retail, smart cities, manufacturing, transport and trade, with AI under human control." />
 <meta property="og:type" content="website" />
@@ -23,7 +23,7 @@
 <script>
     tailwind.config = {
         theme: { extend: {
-            colors: { brand: "#8b7bff", "brand-dark": "#6a58e0", "brand-soft": "rgba(139,123,255,0.12)", accent: "#ff6fae", "accent-soft": "rgba(255,111,174,0.12)", ink: "#e8eaed", muted: "#9ca3af", bg: "#07060f", "bg-alt": "#110f20", "bg-deep": "#040309", border: "rgba(255,255,255,0.08)", "tech-navy": "#07060f", "tech-charcoal": "#110f20" },
+            colors: { brand: "#6a58e0", "brand-dark": "#5443c9", "brand-soft": "rgba(106,88,224,0.10)", accent: "#d6337a", "accent-soft": "rgba(214,51,122,0.10)", ink: "#15132b", muted: "#5a5f73", bg: "#f7f7fc", "bg-alt": "#efeef9", "bg-deep": "#e7e5f5", border: "rgba(21,19,43,0.09)", "tech-navy": "#ffffff", "tech-charcoal": "#ffffff" },
             borderRadius: { DEFAULT: "0.35rem", lg: "0.5rem", xl: "0.75rem", "2xl": "1.25rem", full: "9999px" },
             spacing: { "container-max": "1440px", "stack-md": "1rem", "gutter": "1.5rem", "stack-lg": "2.5rem", "margin-page": "2rem", "stack-sm": "0.5rem" },
             fontFamily: { sans: ["Inter", "sans-serif"], display: ["Sora", "sans-serif"] },
@@ -32,7 +32,7 @@
     }
 </script>
 <link rel="canonical" href="https://codecortexdigital.com/" />
-<link rel="stylesheet" href="css/style.css?v=20261214" />
+<link rel="stylesheet" href="css/style.css?v=20261214b" />
 </head>
 <body class="font-sans text-ink bg-bg min-h-screen flex flex-col overflow-x-hidden">
 <a href="#main" class="sr-only focus:not-sr-only focus:fixed focus:top-3 focus:left-3 focus:z-[100] focus:bg-brand focus:text-black focus:px-4 focus:py-2 focus:rounded-full font-bold">Skip to content</a>
@@ -65,18 +65,61 @@
 
 <main id="main" class="flex-grow pt-14">
 
-<section class="hero-v2 hero-v3 hero-solo relative overflow-hidden px-margin-page">
+<section class="hero-v2 hero-v3 relative overflow-hidden px-margin-page">
     <canvas id="neuro" class="neuro" aria-hidden="true"></canvas>
     <div class="hero-veil" aria-hidden="true"></div>
     <div class="max-w-container-max mx-auto hero-grid hero-inner">
         <div class="hero-copy">
             <span class="eyebrow live-eyebrow"><i class="pulse-dot"></i>AI-First Software Studio · Islamabad, Pakistan</span>
-            <h1 class="font-extrabold text-ink mt-5">Intelligent Products.<br />Enterprise Platforms.<br /><span class="text-gradient">AI With Human Control.</span></h1>
+            <h1 class="font-extrabold text-ink mt-5">Intelligent Products.<br /><span class="text-gradient">Enterprise Platforms. AI With Human Control.</span></h1>
             <p class="hero-sub">Ready-to-adapt products for education, enterprise, retail, smart cities, manufacturing, transport and trade, customised to your business. The AI drafts and flags; your people decide.</p>
             <div class="hero-cta">
                 <a href="projects.html" class="btn-primary font-semibold px-8 py-4 rounded-full inline-flex items-center gap-2">See Our Products <span class="material-symbols-outlined">arrow_forward</span></a>
                 <a href="contact.html" class="btn-outline font-semibold px-8 py-4 rounded-full">Book a Call</a>
             </div>
+        </div>
+        <div class="console" id="cortexConsole" role="region" aria-label="Product showcase">
+            <div class="console-bar"><span class="dots" aria-hidden="true"><i></i><i></i><i></i></span><span class="console-title">cortex / products</span><span class="console-live"><i class="pulse-dot"></i>live</span></div>
+            <div class="console-tabs" role="tablist" aria-label="Products"><button type="button" class="ctab on" role="tab" aria-selected="true" aria-controls="cp0" id="ct0" title="CleanRoute-AI"><span class="material-symbols-outlined">recycling</span><span class="sr-only">CleanRoute-AI</span></button><button type="button" class="ctab" role="tab" aria-selected="false" aria-controls="cp1" id="ct1" title="CC-EMS"><span class="material-symbols-outlined">school</span><span class="sr-only">CC-EMS</span></button><button type="button" class="ctab" role="tab" aria-selected="false" aria-controls="cp2" id="ct2" title="CC-IMS"><span class="material-symbols-outlined">hub</span><span class="sr-only">CC-IMS</span></button><button type="button" class="ctab" role="tab" aria-selected="false" aria-controls="cp3" id="ct3" title="CC-POS"><span class="material-symbols-outlined">point_of_sale</span><span class="sr-only">CC-POS</span></button><button type="button" class="ctab" role="tab" aria-selected="false" aria-controls="cp4" id="ct4" title="SafeKid"><span class="material-symbols-outlined">directions_bus</span><span class="sr-only">SafeKid</span></button><button type="button" class="ctab" role="tab" aria-selected="false" aria-controls="cp5" id="ct5" title="Industrial AI"><span class="material-symbols-outlined">precision_manufacturing</span><span class="sr-only">Industrial AI</span></button></div>
+            <div class="console-body">
+                <div class="cpanel on" role="tabpanel" id="cp0" aria-labelledby="ct0">
+                    <div class="cp-head"><span class="cp-tag">Smart City</span><h3>CleanRoute-AI</h3></div>
+                    <p>Citizens report waste with a photo. AI judges it, ranks it, sends the nearest crew, and checks the job was done.</p>
+                    <ul class="cp-steps"><li style="--i:0"><b>1</b>Photo report</li><li style="--i:1"><b>2</b>AI priority</li><li style="--i:2"><b>3</b>Nearest crew route</li><li style="--i:3"><b>4</b>Verified cleanup</li></ul>
+                    <a class="cp-link" href="projects/cleanroute-ai.html">View CleanRoute-AI <span class="material-symbols-outlined">arrow_forward</span></a>
+                </div>
+                <div class="cpanel" role="tabpanel" id="cp1" aria-labelledby="ct1" hidden>
+                    <div class="cp-head"><span class="cp-tag">Education</span><h3>CC-EMS</h3></div>
+                    <p>Run a whole school from one system, with AI that helps staff without replacing them.</p>
+                    <ul class="cp-steps"><li style="--i:0"><b>1</b>Admissions &amp; grades</li><li style="--i:1"><b>2</b>Fees &amp; campus</li><li style="--i:2"><b>3</b>Instant parent alerts</li><li style="--i:3"><b>4</b>23 languages</li></ul>
+                    <a class="cp-link" href="projects/erp-v2.html">View CC-EMS <span class="material-symbols-outlined">arrow_forward</span></a>
+                </div>
+                <div class="cpanel" role="tabpanel" id="cp2" aria-labelledby="ct2" hidden>
+                    <div class="cp-head"><span class="cp-tag">Enterprise</span><h3>CC-IMS</h3></div>
+                    <p>HR, projects, sales and finance on one platform, with approvals and an audit trail for every important action.</p>
+                    <ul class="cp-steps"><li style="--i:0"><b>1</b>People &amp; HR</li><li style="--i:1"><b>2</b>Projects &amp; sales</li><li style="--i:2"><b>3</b>Finance &amp; control</li><li style="--i:3"><b>4</b>Audit trail</li></ul>
+                    <a class="cp-link" href="projects/cc-ims.html">View CC-IMS <span class="material-symbols-outlined">arrow_forward</span></a>
+                </div>
+                <div class="cpanel" role="tabpanel" id="cp3" aria-labelledby="ct3" hidden>
+                    <div class="cp-head"><span class="cp-tag">Retail</span><h3>CC-POS</h3></div>
+                    <p>A point of sale that keeps selling when the internet or power goes out, and tracks stock and customer credit.</p>
+                    <ul class="cp-steps"><li style="--i:0"><b>1</b>Offline-first</li><li style="--i:1"><b>2</b>Stock &amp; cash</li><li style="--i:2"><b>3</b>Khata credit</li><li style="--i:3"><b>4</b>FBR invoice QR</li></ul>
+                    <a class="cp-link" href="projects/cc-pos.html">View CC-POS <span class="material-symbols-outlined">arrow_forward</span></a>
+                </div>
+                <div class="cpanel" role="tabpanel" id="cp4" aria-labelledby="ct4" hidden>
+                    <div class="cp-head"><span class="cp-tag">Transport</span><h3>SafeKid</h3></div>
+                    <p>Parents see where their child is, from pickup to school and back home, with an instant alert at every step.</p>
+                    <ul class="cp-steps"><li style="--i:0"><b>1</b>Live van GPS</li><li style="--i:1"><b>2</b>QR boarding</li><li style="--i:2"><b>3</b>Instant alerts</li><li style="--i:3"><b>4</b>Parent app</li></ul>
+                    <a class="cp-link" href="projects/safekid.html">View SafeKid <span class="material-symbols-outlined">arrow_forward</span></a>
+                </div>
+                <div class="cpanel" role="tabpanel" id="cp5" aria-labelledby="ct5" hidden>
+                    <div class="cp-head"><span class="cp-tag">Manufacturing</span><h3>Industrial AI</h3></div>
+                    <p>Machine-health monitoring and visual inspection, ready to pilot on your own data.</p>
+                    <ul class="cp-steps"><li style="--i:0"><b>1</b>Learn normal</li><li style="--i:1"><b>2</b>Flag anomalies</li><li style="--i:2"><b>3</b>Inspect defects</li><li style="--i:3"><b>4</b>API + dashboard</li></ul>
+                    <a class="cp-link" href="projects/industrial-ai.html">View Industrial AI <span class="material-symbols-outlined">arrow_forward</span></a>
+                </div>
+            </div>
+            <div class="console-progress" aria-hidden="true"><span></span></div>
         </div>
     </div>
     <div class="max-w-container-max mx-auto hero-stats">
@@ -187,7 +230,7 @@
     </div>
 </footer>
 
-<script src="js/main.js?v=20261214"></script>
-<script src="js/hero.js?v=20261214" defer></script>
+<script src="js/main.js?v=20261214b"></script>
+<script src="js/hero.js?v=20261214b" defer></script>
 </body>
 </html>

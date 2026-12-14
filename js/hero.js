@@ -60,7 +60,7 @@
                     dx = mouse.x - a.x; dy = mouse.y - a.y; d = Math.sqrt(dx * dx + dy * dy);
                     if (d < 170) {
                         al = (1 - d / 170) * .6;
-                        ctx.strokeStyle = 'rgba(255,255,255,' + al.toFixed(3) + ')';
+                        ctx.strokeStyle = 'rgba(106,88,224,' + al.toFixed(3) + ')';
                         ctx.lineWidth = .9;
                         ctx.beginPath(); ctx.moveTo(a.x, a.y); ctx.lineTo(mouse.x, mouse.y); ctx.stroke();
                     }
