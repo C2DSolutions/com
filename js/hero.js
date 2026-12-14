@@ -156,17 +156,17 @@
         document.body.appendChild(pc);
         var px = pc.getContext('2d');
         var PCOL = ['47,232,208', '139,123,255', '242,24,74'];
-        var pn = [], PW = 0, PH = 0, pdpr = 1, pm = { x: -9999, y: -9999, on: false }, praf = 0, fade = 0;
+        var pn = [], PW = 0, PH = 0, pdpr = 1, pm = { x: -9999, y: -9999, on: false, t: 0 }, praf = 0, fade = 0;
         function psize() {
             pdpr = Math.min(window.devicePixelRatio || 1, 2);
             PW = window.innerWidth; PH = window.innerHeight;
             pc.width = PW * pdpr; pc.height = PH * pdpr;
             px.setTransform(pdpr, 0, 0, pdpr, 0, 0);
-            var count = Math.max(40, Math.min(110, Math.round(PW * PH / 14000)));
+            var count = Math.max(90, Math.min(220, Math.round(PW * PH / 6500)));
             pn = [];
             for (var i = 0; i < count; i++) {
                 pn.push({ x: Math.random() * PW, y: Math.random() * PH, vx: (Math.random() - .5) * .3, vy: (Math.random() - .5) * .3,
-                          r: Math.random() * 1.6 + 1, c: PCOL[i % 3] });
+                          r: Math.random() * 1.6 + 1, c: PCOL[i % 3], or: 36 + Math.random() * 200, sp: Math.random() < .5 ? 1 : -1 });
             }
         }
         function pdraw() {
@@ -175,34 +175,41 @@
             px.clearRect(0, 0, PW, PH);
             fade += ((pm.on ? 1 : 0) - fade) * .08;
             if (fade < .01) { return; }
-            var R = 300, i, j, a, b, dx, dy, d, al, near = [];
+            var R = 330, i, j, a, b, dx, dy, d, al, near = [];
+            var resting = pm.on && (performance.now() - pm.t) > 160;   /* pointer has stopped: gather faster */
+            var pull = resting ? 1.7 : .8;
             for (i = 0; i < pn.length; i++) {
                 a = pn[i];
                 a.x += a.vx; a.y += a.vy;
                 if (a.x < -20) a.x = PW + 20; else if (a.x > PW + 20) a.x = -20;
                 if (a.y < -20) a.y = PH + 20; else if (a.y > PH + 20) a.y = -20;
                 dx = pm.x - a.x; dy = pm.y - a.y; d = Math.sqrt(dx * dx + dy * dy);
-                if (pm.on && d < 240 && d > 1) { a.x += dx / d * .9; a.y += dy / d * .9; }
+                if (pm.on && d < 290 && d > 1) {
+                    /* each dot settles on its own ring around the pointer and slowly circles it */
+                    var f = d > a.or ? pull : (d < a.or - 12 ? -.6 : 0), tw = resting ? .35 * a.sp : 0;
+                    a.x += dx / d * f + dy / d * tw; a.y += dy / d * f - dx / d * tw;
+                }
                 if (d < R) { a.v = (1 - d / R) * fade; a.d = d; near.push(a); }
             }
-            px.lineWidth = light ? 1 : .8;
+            px.lineWidth = light ? 1.1 : 1;
             for (i = 0; i < near.length; i++) {
                 a = near[i];
                 for (j = i + 1; j < near.length; j++) {
                     b = near[j]; dx = a.x - b.x; dy = a.y - b.y; d = Math.sqrt(dx * dx + dy * dy);
-                    if (d < 130) {
-                        al = (1 - d / 130) * Math.min(a.v, b.v) * (light ? .7 : .55);
+                    if (d < 150) {
+                        al = (1 - d / 150) * Math.min(a.v, b.v) * (light ? .9 : .8);
                         px.strokeStyle = 'rgba(' + a.c + ',' + al.toFixed(3) + ')';
                         px.beginPath(); px.moveTo(a.x, a.y); px.lineTo(b.x, b.y); px.stroke();
                     }
                 }
-                if (a.d < 230) {
-                    al = (1 - a.d / 230) * fade * (light ? .85 : .7);
+                if (a.d < 260) {
+                    al = (1 - a.d / 260) * fade * (light ? .9 : .85);
                     px.strokeStyle = 'rgba(' + lineRGB + ',' + al.toFixed(3) + ')';
                     px.beginPath(); px.moveTo(a.x, a.y); px.lineTo(pm.x, pm.y); px.stroke();
                 }
-                px.fillStyle = 'rgba(' + a.c + ',' + Math.min(1, a.v * 1.3).toFixed(3) + ')';
-                px.beginPath(); px.arc(a.x, a.y, light ? a.r * 1.4 : a.r, 0, 6.2832); px.fill();
+                px.fillStyle = 'rgba(' + a.c + ',' + Math.min(1, a.v * 1.6).toFixed(3) + ')';
+                px.shadowColor = 'rgba(' + a.c + ',.9)'; px.shadowBlur = 8;
+                px.beginPath(); px.arc(a.x, a.y, a.r * (light ? 1.6 : 1.35), 0, 6.2832); px.fill(); px.shadowBlur = 0;
             }
         }
         function ploop() { pdraw(); praf = (pm.on || fade > .01) ? requestAnimationFrame(ploop) : 0; }
@@ -211,7 +218,7 @@
         var prt; window.addEventListener('resize', function () { clearTimeout(prt); prt = setTimeout(psize, 150); });
         window.addEventListener('pointermove', function (e) {
             if (e.pointerType && e.pointerType !== 'mouse') { return; }
-            pm.x = e.clientX; pm.y = e.clientY;
+            pm.x = e.clientX; pm.y = e.clientY; pm.t = performance.now();
             var r = heroSec ? heroSec.getBoundingClientRect() : null;
             pm.on = !(r && e.clientY >= r.top && e.clientY <= r.bottom);
             pwake();
