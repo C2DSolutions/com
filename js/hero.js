@@ -144,4 +144,84 @@
         cons.addEventListener('focusout', function () { paused = false; restartBar(); schedule(); });
         show(0); schedule();
     }
+
+    /* ---------- Page-wide web (home page): a web forms wherever the pointer rests ----------
+       Only drawn near the pointer, so the rest of the page stays clean. Inactive while the
+       pointer is over the hero, which has its own network canvas. Mouse/trackpad only. */
+    var fine = window.matchMedia('(hover: hover) and (pointer: fine)').matches;
+    if (document.getElementById('cortexConsole') && fine && !reduce) {
+        var heroSec = document.querySelector('.hero-v3');
+        var pc = document.createElement('canvas');
+        pc.className = 'page-web'; pc.setAttribute('aria-hidden', 'true');
+        document.body.appendChild(pc);
+        var px = pc.getContext('2d');
+        var PCOL = ['47,232,208', '139,123,255', '242,24,74'];
+        var pn = [], PW = 0, PH = 0, pdpr = 1, pm = { x: -9999, y: -9999, on: false }, praf = 0, fade = 0;
+        function psize() {
+            pdpr = Math.min(window.devicePixelRatio || 1, 2);
+            PW = window.innerWidth; PH = window.innerHeight;
+            pc.width = PW * pdpr; pc.height = PH * pdpr;
+            px.setTransform(pdpr, 0, 0, pdpr, 0, 0);
+            var count = Math.max(40, Math.min(110, Math.round(PW * PH / 14000)));
+            pn = [];
+            for (var i = 0; i < count; i++) {
+                pn.push({ x: Math.random() * PW, y: Math.random() * PH, vx: (Math.random() - .5) * .3, vy: (Math.random() - .5) * .3,
+                          r: Math.random() * 1.6 + 1, c: PCOL[i % 3] });
+            }
+        }
+        function pdraw() {
+            var light = document.documentElement.getAttribute('data-theme') === 'light';
+            var lineRGB = light ? '98,71,230' : '255,255,255';
+            px.clearRect(0, 0, PW, PH);
+            fade += ((pm.on ? 1 : 0) - fade) * .08;
+            if (fade < .01) { return; }
+            var R = 300, i, j, a, b, dx, dy, d, al, near = [];
+            for (i = 0; i < pn.length; i++) {
+                a = pn[i];
+                a.x += a.vx; a.y += a.vy;
+                if (a.x < -20) a.x = PW + 20; else if (a.x > PW + 20) a.x = -20;
+                if (a.y < -20) a.y = PH + 20; else if (a.y > PH + 20) a.y = -20;
+                dx = pm.x - a.x; dy = pm.y - a.y; d = Math.sqrt(dx * dx + dy * dy);
+                if (pm.on && d < 240 && d > 1) { a.x += dx / d * .9; a.y += dy / d * .9; }
+                if (d < R) { a.v = (1 - d / R) * fade; a.d = d; near.push(a); }
+            }
+            px.lineWidth = light ? 1 : .8;
+            for (i = 0; i < near.length; i++) {
+                a = near[i];
+                for (j = i + 1; j < near.length; j++) {
+                    b = near[j]; dx = a.x - b.x; dy = a.y - b.y; d = Math.sqrt(dx * dx + dy * dy);
+                    if (d < 130) {
+                        al = (1 - d / 130) * Math.min(a.v, b.v) * (light ? .7 : .55);
+                        px.strokeStyle = 'rgba(' + a.c + ',' + al.toFixed(3) + ')';
+                        px.beginPath(); px.moveTo(a.x, a.y); px.lineTo(b.x, b.y); px.stroke();
+                    }
+                }
+                if (a.d < 230) {
+                    al = (1 - a.d / 230) * fade * (light ? .85 : .7);
+                    px.strokeStyle = 'rgba(' + lineRGB + ',' + al.toFixed(3) + ')';
+                    px.beginPath(); px.moveTo(a.x, a.y); px.lineTo(pm.x, pm.y); px.stroke();
+                }
+                px.fillStyle = 'rgba(' + a.c + ',' + Math.min(1, a.v * 1.3).toFixed(3) + ')';
+                px.beginPath(); px.arc(a.x, a.y, light ? a.r * 1.4 : a.r, 0, 6.2832); px.fill();
+            }
+        }
+        function ploop() { pdraw(); praf = (pm.on || fade > .01) ? requestAnimationFrame(ploop) : 0; }
+        function pwake() { if (!praf && !document.hidden) { praf = requestAnimationFrame(ploop); } }
+        psize();
+        var prt; window.addEventListener('resize', function () { clearTimeout(prt); prt = setTimeout(psize, 150); });
+        window.addEventListener('pointermove', function (e) {
+            if (e.pointerType && e.pointerType !== 'mouse') { return; }
+            pm.x = e.clientX; pm.y = e.clientY;
+            var r = heroSec ? heroSec.getBoundingClientRect() : null;
+            pm.on = !(r && e.clientY >= r.top && e.clientY <= r.bottom);
+            pwake();
+        }, { passive: true });
+        window.addEventListener('scroll', function () {
+            if (!heroSec) { return; }
+            var r = heroSec.getBoundingClientRect();
+            if (pm.x > -9999) { pm.on = !(pm.y >= r.top && pm.y <= r.bottom); pwake(); }
+        }, { passive: true });
+        document.documentElement.addEventListener('pointerleave', function () { pm.on = false; });
+        document.addEventListener('visibilitychange', function () { if (!document.hidden) { pwake(); } });
+    }
 })();
