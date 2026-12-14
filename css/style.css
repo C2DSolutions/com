@@ -1406,3 +1406,8 @@ html[data-theme="light"] .hero-v3, html[data-theme="light"] .about-hero, html[da
   background: linear-gradient(135deg, #cfe7dc 0%, #e4f2eb 60%, #f1f8f4 100%); }
 html[data-theme="light"] .bg-bg-alt { background-color: #eaf5ef !important; }
 html[data-theme="light"] h1, html[data-theme="light"] h2.font-extrabold { color: #0f2a1d; }
+
+/* Founders (light theme): readable title pills, mint glow, green ring */
+html[data-theme="light"] .founder-role { color: #00663f; background: #e3f2ea; border-color: rgba(0,119,74,.28); }
+html[data-theme="light"] .founder::before { background: radial-gradient(circle, rgba(0,119,74,.16), rgba(35,162,107,.08) 55%, transparent 70%); }
+html[data-theme="light"] .founder-ring { background: conic-gradient(from var(--ang, 0deg), #00774a, #2fa874, #0f8f6a, #7fd1a8, #00774a); }
