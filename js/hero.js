@@ -146,8 +146,8 @@
     }
 
     /* ---------- Page-wide web (home page): a web forms wherever the pointer rests ----------
-       Only drawn near the pointer, so the rest of the page stays clean. Inactive while the
-       pointer is over the hero, which has its own network canvas. Mouse/trackpad only. */
+       Only drawn near the pointer, so the rest of the page stays clean. Active everywhere on
+       the home page, including the hero. Mouse/trackpad only. */
     var fine = window.matchMedia('(hover: hover) and (pointer: fine)').matches;
     if (document.getElementById('cortexConsole') && fine && !reduce) {
         var heroSec = document.querySelector('.hero-v3');
@@ -219,14 +219,8 @@
         window.addEventListener('pointermove', function (e) {
             if (e.pointerType && e.pointerType !== 'mouse') { return; }
             pm.x = e.clientX; pm.y = e.clientY; pm.t = performance.now();
-            var r = heroSec ? heroSec.getBoundingClientRect() : null;
-            pm.on = !(r && e.clientY >= r.top && e.clientY <= r.bottom);
+            pm.on = true;
             pwake();
-        }, { passive: true });
-        window.addEventListener('scroll', function () {
-            if (!heroSec) { return; }
-            var r = heroSec.getBoundingClientRect();
-            if (pm.x > -9999) { pm.on = !(pm.y >= r.top && pm.y <= r.bottom); pwake(); }
         }, { passive: true });
         document.documentElement.addEventListener('pointerleave', function () { pm.on = false; });
         document.addEventListener('visibilitychange', function () { if (!document.hidden) { pwake(); } });
