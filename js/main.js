@@ -356,3 +356,24 @@
         fUpdate();
     }
 })();
+
+/* Light / dark theme toggle (light is the default; choice is remembered) */
+(function () {
+    var root = document.documentElement;
+    function apply(t) {
+        root.setAttribute('data-theme', t);
+        try { localStorage.setItem('cc-theme', t); } catch (e) {}
+        var meta = document.querySelector('meta[name="theme-color"]');
+        if (meta) { meta.setAttribute('content', t === 'light' ? '#fbfaf8' : '#07060f'); }
+        [].forEach.call(document.querySelectorAll('.theme-toggle'), function (b) {
+            b.setAttribute('aria-label', t === 'light' ? 'Switch to dark theme' : 'Switch to light theme');
+            b.setAttribute('title', t === 'light' ? 'Dark theme' : 'Light theme');
+        });
+    }
+    [].forEach.call(document.querySelectorAll('.theme-toggle'), function (b) {
+        b.addEventListener('click', function () {
+            apply(root.getAttribute('data-theme') === 'light' ? 'dark' : 'light');
+        });
+    });
+    apply(root.getAttribute('data-theme') === 'dark' ? 'dark' : 'light');
+})();
