@@ -361,12 +361,12 @@
     }
 })();
 
-/* Light / dark theme toggle (light is the default; choice is remembered) */
+/* Light / dark theme toggle: every new visit opens in light; a dark choice lasts until the browser is closed */
 (function () {
     var root = document.documentElement;
     function apply(t) {
         root.setAttribute('data-theme', t);
-        try { localStorage.setItem('cc-theme', t); } catch (e) {}
+        try { sessionStorage.setItem('cc-theme', t); } catch (e) {}
         var meta = document.querySelector('meta[name="theme-color"]');
         if (meta) { meta.setAttribute('content', t === 'light' ? '#f6faf8' : '#07060f'); }
         [].forEach.call(document.querySelectorAll('.theme-toggle'), function (b) {
